@@ -1,0 +1,710 @@
+{
+  "artifact_version": "1.0",
+  "benchmark": "confirmatory",
+  "benchmark_b_design_replication": {
+    "fidelity_by_estimator": {
+      "mc_reset_k1": 0.3608889518029306,
+      "mc_reset_k16": 0.42758714951187343,
+      "mc_reset_k2": 0.39755853589858664,
+      "mc_reset_k4": 0.3822605882264962,
+      "mc_reset_k8": 0.4123453850452823,
+      "uniform": 0.609400617148305
+    },
+    "gate": {
+      "bootstrap_support": 0.008,
+      "candidate": "mc_reset_k16",
+      "comparator": "uniform",
+      "decision": "NOT-DEMONSTRATED",
+      "dropped_replicate_count": 0,
+      "median_fidelity_improvement": -0.16821112211102476,
+      "metric": "within_state",
+      "minimum_bootstrap_support": 0.8,
+      "minimum_median_fidelity_improvement": 0.1
+    }
+  },
+  "bootstrap_seed": 20261011,
+  "cross_state_bootstrap": {
+    "dropped_replicate_count": 0,
+    "interval_by_estimator": {
+      "child_average_k16": {
+        "lower_95": 0.4983990816555058,
+        "median": 0.5421739686801892,
+        "upper_95": 0.5818962686167228
+      },
+      "mc_reset_k1": {
+        "lower_95": 0.7123367775722208,
+        "median": 0.7714369150220788,
+        "upper_95": 0.8190563018711741
+      },
+      "mc_reset_k16": {
+        "lower_95": 0.8812265218461633,
+        "median": 0.9265629923038821,
+        "upper_95": 0.9538242463379636
+      },
+      "mc_reset_k2": {
+        "lower_95": 0.7760917577550808,
+        "median": 0.8339262503843432,
+        "upper_95": 0.8772433553814628
+      },
+      "mc_reset_k4": {
+        "lower_95": 0.8249230511226414,
+        "median": 0.8805634730168724,
+        "upper_95": 0.9177141643698116
+      },
+      "mc_reset_k8": {
+        "lower_95": 0.8588636375060531,
+        "median": 0.9095452696902656,
+        "upper_95": 0.9418351293850176
+      },
+      "uniform": {
+        "lower_95": 0.46291193098657085,
+        "median": 0.5023609309984356,
+        "upper_95": 0.5420162056947979
+      }
+    },
+    "problem_draw_count": 50
+  },
+  "cross_state_fidelity_by_estimator": {
+    "child_average_k16": 0.549434826714901,
+    "mc_reset_k1": 0.7709553228249767,
+    "mc_reset_k16": 0.939638948916869,
+    "mc_reset_k2": 0.8151792860113649,
+    "mc_reset_k4": 0.8763102499048993,
+    "mc_reset_k8": 0.9213973244368395,
+    "uniform": 0.5049229816389837
+  },
+  "decision_scope": "confirmatory",
+  "exact_advantage_distribution": {
+    "count": 1280,
+    "maximum": 0.997888702059855,
+    "median": -0.027835213696972977,
+    "minimum": -0.9984214222384682,
+    "zero_count": 0
+  },
+  "number_count": 4,
+  "pivotal_action_detection": {
+    "child_average_k16": {
+      "detected_state_count": 77,
+      "detection_rate": 0.77,
+      "pivotal_state_count": 100
+    },
+    "mc_reset_k1": {
+      "detected_state_count": 63,
+      "detection_rate": 0.63,
+      "pivotal_state_count": 100
+    },
+    "mc_reset_k16": {
+      "detected_state_count": 77,
+      "detection_rate": 0.77,
+      "pivotal_state_count": 100
+    },
+    "mc_reset_k2": {
+      "detected_state_count": 68,
+      "detection_rate": 0.68,
+      "pivotal_state_count": 100
+    },
+    "mc_reset_k4": {
+      "detected_state_count": 71,
+      "detection_rate": 0.71,
+      "pivotal_state_count": 100
+    },
+    "mc_reset_k8": {
+      "detected_state_count": 74,
+      "detection_rate": 0.74,
+      "pivotal_state_count": 100
+    },
+    "uniform": {
+      "detected_state_count": 63,
+      "detection_rate": 0.63,
+      "pivotal_state_count": 100
+    }
+  },
+  "primary_baseline": "shared parent rollout pool per state (predeclared)",
+  "primary_gate": {
+    "bootstrap_support": 1.0,
+    "candidate": "mc_reset_k16",
+    "comparator": "uniform",
+    "decision": "CONFIRMED",
+    "dropped_replicate_count": 0,
+    "median_fidelity_improvement": 0.18090193870831228,
+    "metric": "within_state",
+    "minimum_bootstrap_support": 0.8,
+    "minimum_median_fidelity_improvement": 0.1
+  },
+  "problem_selection": {
+    "explicit_canonical_hashes": [],
+    "problem_count": 50,
+    "problem_offset": 50
+  },
+  "problems": [
+    {
+      "canonical_hash": "5c4fba111021d25fc3873d8065a5bde5",
+      "checkpoint_path": "problems/5c4fba111021d25fc3873d8065a5bde5.json",
+      "checkpoint_sha256": "30afa8f13f9a10821c434afd4d8e0b00fa623f64faee818670298fa3e59b53b6",
+      "node_count": 197,
+      "nonterminal_state_count": 91,
+      "scoring_duration_seconds": 36.331679716706276
+    },
+    {
+      "canonical_hash": "5d28b52b8a914073ee46839fc815dfcb",
+      "checkpoint_path": "problems/5d28b52b8a914073ee46839fc815dfcb.json",
+      "checkpoint_sha256": "494f6a243edfeff0316a0bff8a4522ebbbd74871c29b082555e801fb00624b97",
+      "node_count": 265,
+      "nonterminal_state_count": 112,
+      "scoring_duration_seconds": 43.291135558858514
+    },
+    {
+      "canonical_hash": "5ebcc9d20f7793504b0459ed911580ee",
+      "checkpoint_path": "problems/5ebcc9d20f7793504b0459ed911580ee.json",
+      "checkpoint_sha256": "efea6ec93cd3570b09c6a9a434477e0b40dfa5064c12d588d2f63d761a499ae5",
+      "node_count": 239,
+      "nonterminal_state_count": 103,
+      "scoring_duration_seconds": 40.48242616839707
+    },
+    {
+      "canonical_hash": "5fc15be7be801c551ca743504682e7b7",
+      "checkpoint_path": "problems/5fc15be7be801c551ca743504682e7b7.json",
+      "checkpoint_sha256": "17d5255e7403fe5217fbfc102c64ebef030423c17027fab9ca8cd2ac79626861",
+      "node_count": 256,
+      "nonterminal_state_count": 111,
+      "scoring_duration_seconds": 42.3419570364058
+    },
+    {
+      "canonical_hash": "607b90eef09fe73e2f29a61f36d454a7",
+      "checkpoint_path": "problems/607b90eef09fe73e2f29a61f36d454a7.json",
+      "checkpoint_sha256": "893a2549db6186c9b36d6ec3b39f60ab098149e2871f728d546ae54c0949c4ae",
+      "node_count": 127,
+      "nonterminal_state_count": 55,
+      "scoring_duration_seconds": 21.031464219093323
+    },
+    {
+      "canonical_hash": "61a1dd7a1aa44c7b00a7bb30fe0d7ba7",
+      "checkpoint_path": "problems/61a1dd7a1aa44c7b00a7bb30fe0d7ba7.json",
+      "checkpoint_sha256": "4b54d1b36f7d8e706a8b8545f311c43d7c3ddadd8a0f0b4ba7c456e7cfbb971f",
+      "node_count": 258,
+      "nonterminal_state_count": 112,
+      "scoring_duration_seconds": 42.55847046710551
+    },
+    {
+      "canonical_hash": "62c3823cdb04a6529a13a27045a4df30",
+      "checkpoint_path": "problems/62c3823cdb04a6529a13a27045a4df30.json",
+      "checkpoint_sha256": "6c5a014bb51a60b8db59c9aacfa7783b914966afdd5cd93b2d36f0fef7ec4994",
+      "node_count": 149,
+      "nonterminal_state_count": 65,
+      "scoring_duration_seconds": 24.74346786364913
+    },
+    {
+      "canonical_hash": "63568261ae35a7d72120d9816dde9bf4",
+      "checkpoint_path": "problems/63568261ae35a7d72120d9816dde9bf4.json",
+      "checkpoint_sha256": "a461e33fc9bbc0d2b2f6405f814fb39f1827ce9cf6978ea28f57b61668b2e1f9",
+      "node_count": 172,
+      "nonterminal_state_count": 82,
+      "scoring_duration_seconds": 31.30285363085568
+    },
+    {
+      "canonical_hash": "6419f4febd421b570dfe09227bbca15f",
+      "checkpoint_path": "problems/6419f4febd421b570dfe09227bbca15f.json",
+      "checkpoint_sha256": "3a50c7776b1d2906f73491fd760c9c7f510f3fd27461f071be5ba51615361634",
+      "node_count": 267,
+      "nonterminal_state_count": 113,
+      "scoring_duration_seconds": 42.578101232647896
+    },
+    {
+      "canonical_hash": "699da852ada2f1be07d2fcff83e1eed1",
+      "checkpoint_path": "problems/699da852ada2f1be07d2fcff83e1eed1.json",
+      "checkpoint_sha256": "8b2d74ae454994daf1b367366a18f28b8ec0ef02f1d6c7609f1700ef6cf71f6f",
+      "node_count": 147,
+      "nonterminal_state_count": 63,
+      "scoring_duration_seconds": 24.046267045661807
+    },
+    {
+      "canonical_hash": "6eec1c58ef87d332f474ae5ac36feafb",
+      "checkpoint_path": "problems/6eec1c58ef87d332f474ae5ac36feafb.json",
+      "checkpoint_sha256": "3094ca72219af75e4371b279d65d26c81d7cbc083bafa79612d5c57149c64fb3",
+      "node_count": 183,
+      "nonterminal_state_count": 88,
+      "scoring_duration_seconds": 33.06560813635588
+    },
+    {
+      "canonical_hash": "7454a28144363e7c0534d1c220a89cd7",
+      "checkpoint_path": "problems/7454a28144363e7c0534d1c220a89cd7.json",
+      "checkpoint_sha256": "c0e0e271d93655129a97b70d66b2551b45b5532bce7291f18736785f4c1b9d48",
+      "node_count": 231,
+      "nonterminal_state_count": 101,
+      "scoring_duration_seconds": 38.07921786792576
+    },
+    {
+      "canonical_hash": "76afdffa4635ea602609446f92ba73c1",
+      "checkpoint_path": "problems/76afdffa4635ea602609446f92ba73c1.json",
+      "checkpoint_sha256": "9b97cbb82d9d775963fdd77cd6f4e583f6b0b602e92ac4e247df93b120baf863",
+      "node_count": 197,
+      "nonterminal_state_count": 90,
+      "scoring_duration_seconds": 34.09401249885559
+    },
+    {
+      "canonical_hash": "77b5dc2b2ff756e8a592bee65a20dc73",
+      "checkpoint_path": "problems/77b5dc2b2ff756e8a592bee65a20dc73.json",
+      "checkpoint_sha256": "7291575602f1dd6d0cf342bf911adbc0b22ab26f4c46a31485b80976db7b2b7a",
+      "node_count": 151,
+      "nonterminal_state_count": 64,
+      "scoring_duration_seconds": 25.012408381327987
+    },
+    {
+      "canonical_hash": "7813f7cff79711b07010de51ad12dd64",
+      "checkpoint_path": "problems/7813f7cff79711b07010de51ad12dd64.json",
+      "checkpoint_sha256": "d80e4419988fba2630d3c767598c77a23c0f18f5d199e4c530d1dcd60655cf1e",
+      "node_count": 265,
+      "nonterminal_state_count": 113,
+      "scoring_duration_seconds": 42.64924761466682
+    },
+    {
+      "canonical_hash": "7958b6d5c16581c53a7671674b2c74ca",
+      "checkpoint_path": "problems/7958b6d5c16581c53a7671674b2c74ca.json",
+      "checkpoint_sha256": "5693109338de7c322079b4b27884f3aeaa829828e42adb06d6d938c35ce920bd",
+      "node_count": 251,
+      "nonterminal_state_count": 111,
+      "scoring_duration_seconds": 41.92216372489929
+    },
+    {
+      "canonical_hash": "7a3da06d0523fedb4fa33e3b6decfd4c",
+      "checkpoint_path": "problems/7a3da06d0523fedb4fa33e3b6decfd4c.json",
+      "checkpoint_sha256": "ccc8ddf643d08efd97aba9d3828caa4aac8b9bb178275358f50404e93239cf76",
+      "node_count": 215,
+      "nonterminal_state_count": 106,
+      "scoring_duration_seconds": 40.38171509094536
+    },
+    {
+      "canonical_hash": "7b2e3edeb2d5addb3db9cc672626aa4c",
+      "checkpoint_path": "problems/7b2e3edeb2d5addb3db9cc672626aa4c.json",
+      "checkpoint_sha256": "0c191e251ee23a87783ad880c114c47d7738c43d635e41cc602a050907feeeba",
+      "node_count": 151,
+      "nonterminal_state_count": 65,
+      "scoring_duration_seconds": 24.993867555633187
+    },
+    {
+      "canonical_hash": "7b855a5eac10874fcf385b57e2eedc77",
+      "checkpoint_path": "problems/7b855a5eac10874fcf385b57e2eedc77.json",
+      "checkpoint_sha256": "ba11f84f152867dbb9d9edfb5eb09eebba229b70595cb5aaad6713900cbd3fdb",
+      "node_count": 271,
+      "nonterminal_state_count": 114,
+      "scoring_duration_seconds": 43.12889411486685
+    },
+    {
+      "canonical_hash": "7b8cbb89643409383395d22d0794762e",
+      "checkpoint_path": "problems/7b8cbb89643409383395d22d0794762e.json",
+      "checkpoint_sha256": "89a868cda5110ccbed817edd57a7b26969b92c2c57cd2b5e788a68ea91720bcd",
+      "node_count": 150,
+      "nonterminal_state_count": 65,
+      "scoring_duration_seconds": 24.892530592158437
+    },
+    {
+      "canonical_hash": "7be1edf14ca124d2577107b5d44fa61c",
+      "checkpoint_path": "problems/7be1edf14ca124d2577107b5d44fa61c.json",
+      "checkpoint_sha256": "53beea95a9ca1d047818d1cd0c18f0082000528d51419a2dd30db18cdf547bae",
+      "node_count": 160,
+      "nonterminal_state_count": 82,
+      "scoring_duration_seconds": 31.577144104987383
+    },
+    {
+      "canonical_hash": "7e4bd6415c724bd5d65d8826c88fbbda",
+      "checkpoint_path": "problems/7e4bd6415c724bd5d65d8826c88fbbda.json",
+      "checkpoint_sha256": "45f55413f1eb3da2dddc05ca8fc883c7166b5da9ee8f5277baffa381a0186478",
+      "node_count": 256,
+      "nonterminal_state_count": 111,
+      "scoring_duration_seconds": 41.93528928980231
+    },
+    {
+      "canonical_hash": "7e91bceecf80ae9e861df3650dedc660",
+      "checkpoint_path": "problems/7e91bceecf80ae9e861df3650dedc660.json",
+      "checkpoint_sha256": "7542097fd42bba33b93704588b5659ce153a075190526c3d809afa432c3aa868",
+      "node_count": 254,
+      "nonterminal_state_count": 113,
+      "scoring_duration_seconds": 42.830583442002535
+    },
+    {
+      "canonical_hash": "8158f439e72e1ffb1d13d642647d6fc0",
+      "checkpoint_path": "problems/8158f439e72e1ffb1d13d642647d6fc0.json",
+      "checkpoint_sha256": "1f470c7f38915153bacb045502e500875635a2e49dc7541a4bd4daa8389d0fed",
+      "node_count": 169,
+      "nonterminal_state_count": 81,
+      "scoring_duration_seconds": 30.841534240171313
+    },
+    {
+      "canonical_hash": "82e4aab28038fe4adf244bcb109101e4",
+      "checkpoint_path": "problems/82e4aab28038fe4adf244bcb109101e4.json",
+      "checkpoint_sha256": "b75fb05377f73e61f5ee946e0f8818812bd4b8019aaabd299942172fd589c5a3",
+      "node_count": 177,
+      "nonterminal_state_count": 81,
+      "scoring_duration_seconds": 30.618174044415355
+    },
+    {
+      "canonical_hash": "83fc2063ac7df056791555a9c21c1598",
+      "checkpoint_path": "problems/83fc2063ac7df056791555a9c21c1598.json",
+      "checkpoint_sha256": "68c3900d8dfa6ca41fdc62c356961809bc90b8c2761859750216deef93033212",
+      "node_count": 239,
+      "nonterminal_state_count": 102,
+      "scoring_duration_seconds": 38.57618940807879
+    },
+    {
+      "canonical_hash": "843af229c49bd12bd5a16fe20b7206d5",
+      "checkpoint_path": "problems/843af229c49bd12bd5a16fe20b7206d5.json",
+      "checkpoint_sha256": "4d8609371aaa38c1c025fc0f1a3914eaf923d5c1e6d91c646c3bf99a25a664e0",
+      "node_count": 232,
+      "nonterminal_state_count": 111,
+      "scoring_duration_seconds": 42.101268619298935
+    },
+    {
+      "canonical_hash": "8498c7f1432df99222a34a2859aebfa7",
+      "checkpoint_path": "problems/8498c7f1432df99222a34a2859aebfa7.json",
+      "checkpoint_sha256": "1353e95c362c5ce36040d9ee83d6cbc31236164d00f5a3da8d7dd3e3428f0b22",
+      "node_count": 259,
+      "nonterminal_state_count": 111,
+      "scoring_duration_seconds": 42.11160641349852
+    },
+    {
+      "canonical_hash": "850ba52e4ae75e036c307cc388ea909e",
+      "checkpoint_path": "problems/850ba52e4ae75e036c307cc388ea909e.json",
+      "checkpoint_sha256": "e3820417d58c5e5d54f6459568b4e10baa55572f634310ea599ce925e04ccfaf",
+      "node_count": 141,
+      "nonterminal_state_count": 59,
+      "scoring_duration_seconds": 23.332753958180547
+    },
+    {
+      "canonical_hash": "885c4eccfa42be5fd1363b6fb5d050a7",
+      "checkpoint_path": "problems/885c4eccfa42be5fd1363b6fb5d050a7.json",
+      "checkpoint_sha256": "5412c90a6a05654ec419659ae72388e9b3d65db6eb527362b71169457cf4a4e4",
+      "node_count": 248,
+      "nonterminal_state_count": 113,
+      "scoring_duration_seconds": 42.66667000390589
+    },
+    {
+      "canonical_hash": "88a4f24053b00b15e0d4aac1d610cea0",
+      "checkpoint_path": "problems/88a4f24053b00b15e0d4aac1d610cea0.json",
+      "checkpoint_sha256": "f5f4a472fff8b560dc8d4c130c2f461d67ce7fc259a75ca50fccdd1378f7ea4e",
+      "node_count": 252,
+      "nonterminal_state_count": 110,
+      "scoring_duration_seconds": 41.453442722558975
+    },
+    {
+      "canonical_hash": "8b4f40d7a067c35765df7677567485d5",
+      "checkpoint_path": "problems/8b4f40d7a067c35765df7677567485d5.json",
+      "checkpoint_sha256": "2e42b7520ce98a795bfb217934b72799862662939604b6a825e259e4332f4e1a",
+      "node_count": 263,
+      "nonterminal_state_count": 113,
+      "scoring_duration_seconds": 42.90094620361924
+    },
+    {
+      "canonical_hash": "8c0ce3995f216627d85acd3b43dfffc1",
+      "checkpoint_path": "problems/8c0ce3995f216627d85acd3b43dfffc1.json",
+      "checkpoint_sha256": "ef8f964470481aaa114e0e099c43d6800f2b840fa30d968715db680e1e265237",
+      "node_count": 267,
+      "nonterminal_state_count": 114,
+      "scoring_duration_seconds": 42.92988972738385
+    },
+    {
+      "canonical_hash": "8dfeb4ce695e041177f80cb13e1e9103",
+      "checkpoint_path": "problems/8dfeb4ce695e041177f80cb13e1e9103.json",
+      "checkpoint_sha256": "1af1186ca35264150251fd52227d127e771cd10a058b2a27670baf959c1f2397",
+      "node_count": 272,
+      "nonterminal_state_count": 114,
+      "scoring_duration_seconds": 42.96066016331315
+    },
+    {
+      "canonical_hash": "8f06dbcfa9453440622fff99618e9c2d",
+      "checkpoint_path": "problems/8f06dbcfa9453440622fff99618e9c2d.json",
+      "checkpoint_sha256": "22ccf449b5628cc8c36142998ce1a784a37d3e6e23a3ab4c5c7670aa915efe5f",
+      "node_count": 152,
+      "nonterminal_state_count": 64,
+      "scoring_duration_seconds": 24.3515257332474
+    },
+    {
+      "canonical_hash": "907e0ac53d0012ea3eaf043f5b1dc90a",
+      "checkpoint_path": "problems/907e0ac53d0012ea3eaf043f5b1dc90a.json",
+      "checkpoint_sha256": "e9abe9607f0cb9054cca9e30b14721749a6caea994562864cf2c1daa6e36ab32",
+      "node_count": 255,
+      "nonterminal_state_count": 111,
+      "scoring_duration_seconds": 41.79264209419489
+    },
+    {
+      "canonical_hash": "90cdc32447f38b61bb06d202cc23d95b",
+      "checkpoint_path": "problems/90cdc32447f38b61bb06d202cc23d95b.json",
+      "checkpoint_sha256": "348edd42f27b16b3355e5895881b0789b0bc490e657532685ac8df1b78c9f85f",
+      "node_count": 201,
+      "nonterminal_state_count": 91,
+      "scoring_duration_seconds": 34.314923603087664
+    },
+    {
+      "canonical_hash": "90e3cf1e57b4099247815448a6eb79e1",
+      "checkpoint_path": "problems/90e3cf1e57b4099247815448a6eb79e1.json",
+      "checkpoint_sha256": "6561026d018a16d7d32f9d3da59e640b218308fc9cf89f0e6cc83c7a17183407",
+      "node_count": 237,
+      "nonterminal_state_count": 109,
+      "scoring_duration_seconds": 41.141033755615354
+    },
+    {
+      "canonical_hash": "93596d855824b8f94c3a79dbc9d0e9a4",
+      "checkpoint_path": "problems/93596d855824b8f94c3a79dbc9d0e9a4.json",
+      "checkpoint_sha256": "d0e1f61119365bb1f96049945a89757a034aff30b81444f77350128c6e2c3ecd",
+      "node_count": 195,
+      "nonterminal_state_count": 89,
+      "scoring_duration_seconds": 33.49238973483443
+    },
+    {
+      "canonical_hash": "93f14ea811be883eb9dfd457b47aa640",
+      "checkpoint_path": "problems/93f14ea811be883eb9dfd457b47aa640.json",
+      "checkpoint_sha256": "ea4ad466dbdf83699133303a5438e302cdfb505eb0aeee24a29b5a4888a0aba5",
+      "node_count": 271,
+      "nonterminal_state_count": 114,
+      "scoring_duration_seconds": 43.54892030917108
+    },
+    {
+      "canonical_hash": "99d46c17ce7c5aa7aef5321d6e6bd678",
+      "checkpoint_path": "problems/99d46c17ce7c5aa7aef5321d6e6bd678.json",
+      "checkpoint_sha256": "4464b582d65318501148198854f60eb7f8a6b36c0036f0037b007210edc28fe9",
+      "node_count": 229,
+      "nonterminal_state_count": 107,
+      "scoring_duration_seconds": 40.84902300685644
+    },
+    {
+      "canonical_hash": "9b8f52a8704db686a611b060b8c0da59",
+      "checkpoint_path": "problems/9b8f52a8704db686a611b060b8c0da59.json",
+      "checkpoint_sha256": "1bc936251a9c33e757a5b38bf7ac8439844920682949ba11e4294b3eec53bcd3",
+      "node_count": 117,
+      "nonterminal_state_count": 53,
+      "scoring_duration_seconds": 19.960845028981566
+    },
+    {
+      "canonical_hash": "9e582e3bc1f221adf389bfb149c87641",
+      "checkpoint_path": "problems/9e582e3bc1f221adf389bfb149c87641.json",
+      "checkpoint_sha256": "33d72409018e424f47f3ad3f9aa70201f416f137f2461ab5bb5deac5759984bf",
+      "node_count": 238,
+      "nonterminal_state_count": 106,
+      "scoring_duration_seconds": 40.61827199161053
+    },
+    {
+      "canonical_hash": "9ef35f53efa783aaf4a0284401d0c4c6",
+      "checkpoint_path": "problems/9ef35f53efa783aaf4a0284401d0c4c6.json",
+      "checkpoint_sha256": "079f9246297194555f5ed8efb8b48754395236a02a060274c0f576beb7b18430",
+      "node_count": 258,
+      "nonterminal_state_count": 113,
+      "scoring_duration_seconds": 42.657708475366235
+    },
+    {
+      "canonical_hash": "9f40d9a266f4f57603e5ad8d02a533f9",
+      "checkpoint_path": "problems/9f40d9a266f4f57603e5ad8d02a533f9.json",
+      "checkpoint_sha256": "0a45c81918c04a238f64cef00a7dfb0f51a3f041ba34a31f997a588e4fb0c9b2",
+      "node_count": 156,
+      "nonterminal_state_count": 65,
+      "scoring_duration_seconds": 24.497350638732314
+    },
+    {
+      "canonical_hash": "a0310389603664101b2ad62840f922b2",
+      "checkpoint_path": "problems/a0310389603664101b2ad62840f922b2.json",
+      "checkpoint_sha256": "0325ff3f5449a294c373d70b7a944163bd9a31d6cde7b5e19a54abc6eb433f41",
+      "node_count": 247,
+      "nonterminal_state_count": 110,
+      "scoring_duration_seconds": 42.31618510000408
+    },
+    {
+      "canonical_hash": "a0687b86f785a2e3c8508a6400cc9ad2",
+      "checkpoint_path": "problems/a0687b86f785a2e3c8508a6400cc9ad2.json",
+      "checkpoint_sha256": "dd33f46f72fb6bde2e9c1fbeb2bff8e670aadbe00c9c042502290afb9176423d",
+      "node_count": 265,
+      "nonterminal_state_count": 112,
+      "scoring_duration_seconds": 42.09903693571687
+    },
+    {
+      "canonical_hash": "a238877dd2c5a2d21dc6f32ae609205c",
+      "checkpoint_path": "problems/a238877dd2c5a2d21dc6f32ae609205c.json",
+      "checkpoint_sha256": "16740414ca66e93107f44632a01d7e6a04f75ef11606dc1402d36af07f6fb68e",
+      "node_count": 269,
+      "nonterminal_state_count": 114,
+      "scoring_duration_seconds": 42.843394476920366
+    },
+    {
+      "canonical_hash": "a2a9efc2d98524edd2f0dd9a028d01d2",
+      "checkpoint_path": "problems/a2a9efc2d98524edd2f0dd9a028d01d2.json",
+      "checkpoint_sha256": "046eb1de14fac5f2ef2fde2eae8baf6a725f09a3ee89903cfbd00a68c35f6148",
+      "node_count": 242,
+      "nonterminal_state_count": 102,
+      "scoring_duration_seconds": 38.324162842705846
+    },
+    {
+      "canonical_hash": "a30ccde5f29dfa3c1a36a66ae496b38e",
+      "checkpoint_path": "problems/a30ccde5f29dfa3c1a36a66ae496b38e.json",
+      "checkpoint_sha256": "727ad566ec6a320db8b1bc61f0bf9fd00e786b2153c1534515b7fa03c1055bba",
+      "node_count": 233,
+      "nonterminal_state_count": 110,
+      "scoring_duration_seconds": 41.573851900175214
+    }
+  ],
+  "rollout_cost_by_estimator": {
+    "child_average_k16": 16,
+    "mc_reset_k1": 2,
+    "mc_reset_k16": 32,
+    "mc_reset_k2": 4,
+    "mc_reset_k4": 8,
+    "mc_reset_k8": 16,
+    "uniform": 1
+  },
+  "secondary_gates": {
+    "baseline_value": {
+      "bootstrap_support": 1.0,
+      "candidate": "mc_reset_k16",
+      "comparator": "child_average_k16",
+      "decision": "PASS",
+      "dropped_replicate_count": 0,
+      "median_fidelity_improvement": 0.38277730956167905,
+      "metric": "cross_state",
+      "minimum_bootstrap_support": 0.8,
+      "minimum_median_fidelity_improvement": 0.1
+    },
+    "cross_state_capability": {
+      "bootstrap_support": 1.0,
+      "candidate": "mc_reset_k16",
+      "comparator": "uniform",
+      "decision": "PASS",
+      "dropped_replicate_count": 0,
+      "median_fidelity_improvement": 0.4220056665442457,
+      "metric": "cross_state",
+      "minimum_bootstrap_support": 0.8,
+      "minimum_median_fidelity_improvement": 0.1
+    }
+  },
+  "seed": 20261010,
+  "selected_action_count_by_depth": {
+    "0": 830,
+    "1": 450
+  },
+  "selected_state_count_by_depth": {
+    "0": 50,
+    "1": 50
+  },
+  "selection_depths": [
+    0,
+    1
+  ],
+  "sign_agreement_by_estimator": {
+    "child_average_k16": {
+      "agreeing_action_count": 149,
+      "agreement_rate": 0.11640625,
+      "scored_action_count": 1280
+    },
+    "mc_reset_k1": {
+      "agreeing_action_count": 382,
+      "agreement_rate": 0.2984375,
+      "scored_action_count": 1280
+    },
+    "mc_reset_k16": {
+      "agreeing_action_count": 731,
+      "agreement_rate": 0.57109375,
+      "scored_action_count": 1280
+    },
+    "mc_reset_k2": {
+      "agreeing_action_count": 477,
+      "agreement_rate": 0.37265625,
+      "scored_action_count": 1280
+    },
+    "mc_reset_k4": {
+      "agreeing_action_count": 601,
+      "agreement_rate": 0.46953125,
+      "scored_action_count": 1280
+    },
+    "mc_reset_k8": {
+      "agreeing_action_count": 679,
+      "agreement_rate": 0.53046875,
+      "scored_action_count": 1280
+    },
+    "uniform": {
+      "agreeing_action_count": 127,
+      "agreement_rate": 0.09921875,
+      "scored_action_count": 1280
+    }
+  },
+  "status": "completed",
+  "throughput": {
+    "scoring_seconds": 1828.1449064854532,
+    "state_scoring_count": 24045,
+    "state_scorings_per_second": 13.152677293084878
+  },
+  "within_state_bootstrap": {
+    "dropped_replicate_count": 0,
+    "interval_by_estimator": {
+      "child_average_k16": {
+        "lower_95": 0.6005675762058308,
+        "median": 0.7636638064758188,
+        "upper_95": 0.8754002193747319
+      },
+      "mc_reset_k1": {
+        "lower_95": 0.3933768876469966,
+        "median": 0.5747606782033579,
+        "upper_95": 0.731851562388815
+      },
+      "mc_reset_k16": {
+        "lower_95": 0.6005675762058308,
+        "median": 0.7636638064758188,
+        "upper_95": 0.8754002193747319
+      },
+      "mc_reset_k2": {
+        "lower_95": 0.4707345224253334,
+        "median": 0.6426869702954323,
+        "upper_95": 0.7887778631325987
+      },
+      "mc_reset_k4": {
+        "lower_95": 0.5195220619235276,
+        "median": 0.6915512394132393,
+        "upper_95": 0.8314687202301518
+      },
+      "mc_reset_k8": {
+        "lower_95": 0.5641380080145627,
+        "median": 0.730703923039292,
+        "upper_95": 0.8531151760698846
+      },
+      "uniform": {
+        "lower_95": 0.3933768876469966,
+        "median": 0.5747606782033579,
+        "upper_95": 0.731851562388815
+      }
+    },
+    "problem_draw_count": 50
+  },
+  "within_state_fidelity_by_estimator": {
+    "child_average_k16": 0.7985392525655202,
+    "mc_reset_k1": 0.609400617148305,
+    "mc_reset_k16": 0.7985392525655202,
+    "mc_reset_k2": 0.6757572718176434,
+    "mc_reset_k4": 0.7244166940580204,
+    "mc_reset_k8": 0.7394831765331078,
+    "uniform": 0.609400617148305
+  },
+  "within_state_fidelity_by_estimator_and_depth": {
+    "child_average_k16": {
+      "0": 0.7280098062740399,
+      "1": 0.9989860843435105
+    },
+    "mc_reset_k1": {
+      "0": 0.5009298880264926,
+      "1": 0.9989860843435105
+    },
+    "mc_reset_k16": {
+      "0": 0.7280098062740399,
+      "1": 0.9989860843435105
+    },
+    "mc_reset_k2": {
+      "0": 0.5917591375448203,
+      "1": 0.9989860843435105
+    },
+    "mc_reset_k4": {
+      "0": 0.6396773839916292,
+      "1": 0.9989860843435105
+    },
+    "mc_reset_k8": {
+      "0": 0.6595280722248315,
+      "1": 0.9989860843435105
+    },
+    "uniform": {
+      "0": 0.5009298880264926,
+      "1": 0.9989860843435105
+    }
+  }
+}

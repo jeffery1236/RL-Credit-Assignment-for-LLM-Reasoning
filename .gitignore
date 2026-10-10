@@ -23,3 +23,7 @@ artifacts/phase3/credit-estimator-pilot/qwen3.5-4b/problems/
 artifacts/phase3/credit-estimator-pilot/qwen3.5-4b/smoke/
 artifacts/phase3/credit-estimator-pilot/qwen3.5-4b/stratified/phase3_credit_estimator_stratified.json
 artifacts/phase3/credit-estimator-pilot/qwen3.5-4b/stratified/problems/
+# Confirmatory raw checkpoints and bootstrap draws; each compact summary
+# records every checkpoint's SHA-256.
+artifacts/phase3/credit-estimator-confirmatory/qwen3.5-4b/*/problems/
+artifacts/phase3/credit-estimator-confirmatory/qwen3.5-4b/*/phase3_credit_estimator_confirmatory.json
