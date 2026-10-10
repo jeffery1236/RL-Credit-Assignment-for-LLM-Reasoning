@@ -789,7 +789,7 @@ def _validate_stratified_checkpoint(
     manifest: Mapping[str, object],
     reasoning_dag: Any,
 ) -> None:
-    """Reject any Benchmark B cache identity or policy-coverage drift."""
+    """Reject any stratified-run cache identity or policy-coverage drift."""
     configuration = _migrated_stratified_configuration(
         checkpoint.get("checkpoint_configuration")
     )
@@ -798,7 +798,7 @@ def _validate_stratified_checkpoint(
         configuration != manifest["checkpoint_configuration"]
         or metadata != manifest["scorer_metadata"]
     ):
-        raise ValueError("Checkpoint does not match the Benchmark B run manifest")
+        raise ValueError("Checkpoint does not match its run manifest")
     if (
         checkpoint.get("canonical_hash") != selected_problem.canonical_hash
         or checkpoint.get("root") != serialize_state(selected_problem.state)
