@@ -7,6 +7,12 @@ Key Terms:
   the parent state (estimating Vπ) or from an action's child state
   (estimating Qπ). Estimators are derived from these, never stored separately.
 - Fidelity: Spearman correlation between exact and estimated within-state ranks.
+- Cross-state fidelity: Spearman correlation between exact advantages and mean
+  estimated credits pooled across every selected state, without ranking inside
+  each state first. Only this view can see a baseline that is constant within
+  a state.
+- Child average: the mean of 16 child outcomes with no baseline, the
+  comparator that isolates what a shared parent baseline adds.
 - Pivotal state: a selected state whose exact best action is unique, so an
   estimator can be scored on whether it recovers that single action.
 
@@ -26,6 +32,7 @@ from __future__ import annotations
 
 import math
 import random
+import statistics
 from collections.abc import Hashable, Mapping, Sequence
 from dataclasses import dataclass
 
@@ -44,6 +51,9 @@ ROLLOUT_COST_BY_ESTIMATOR = {
     UNIFORM_ESTIMATOR: 1,
     **{f"mc_reset_k{count}": 2 * count for count in NESTED_ROLLOUT_COUNTS},
 }
+CHILD_AVERAGE_ESTIMATOR = "child_average_k16"
+CONFIRMATORY_ESTIMATOR_ORDER = (*PHASE3_ESTIMATOR_ORDER, CHILD_AVERAGE_ESTIMATOR)
+FIDELITY_METRICS = ("within_state", "cross_state")
 
 
 @dataclass(frozen=True, slots=True)
@@ -85,6 +95,15 @@ class ProblemClusteredFidelity:
 
 
 @dataclass(frozen=True, slots=True)
+class PairedFidelityImprovement:
+    """How much one estimator beats another across paired bootstrap draws."""
+
+    median_improvement: float
+    # Fraction of replicates where the candidate is strictly better.
+    support: float
+
+
+@dataclass(frozen=True, slots=True)
 class PivotalActionDetection:
     """How often an estimator recovers a state's unique exact-best action."""
 
@@ -99,16 +118,32 @@ class PivotalActionDetection:
         return self.detected_state_count / self.pivotal_state_count
 
 
+@dataclass(frozen=True, slots=True)
+class SignAgreement:
+    """How often mean estimated credit has the exact advantage's sign."""
+
+    agreeing_action_count: int
+    # Actions whose exact advantage is nonzero; zero advantages have no sign.
+    scored_action_count: int
+
+    @property
+    def agreement_rate(self) -> float | None:
+        """Return the agreement rate, or None when no action was scored."""
+        if self.scored_action_count == 0:
+            return None
+        return self.agreeing_action_count / self.scored_action_count
+
+
 def stable_estimator_order(estimator_keys: Sequence[str]) -> tuple[str, ...]:
     """Order Phase 3 estimators independently of checkpoint JSON key order."""
     estimator_key_set = set(estimator_keys)
     known_estimators = tuple(
         estimator
-        for estimator in PHASE3_ESTIMATOR_ORDER
+        for estimator in CONFIRMATORY_ESTIMATOR_ORDER
         if estimator in estimator_key_set
     )
     unexpected_estimators = tuple(
-        sorted(estimator_key_set.difference(PHASE3_ESTIMATOR_ORDER))
+        sorted(estimator_key_set.difference(CONFIRMATORY_ESTIMATOR_ORDER))
     )
     return known_estimators + unexpected_estimators
 
@@ -152,12 +187,17 @@ def estimator_credit_samples(
 ) -> tuple[float, ...]:
     """Derive one estimator's credit samples from a single raw rollout draw.
 
-    Uniform uses the first child outcome and no baseline; Sampled
-    Counterfactual Advantage at K uses the first K paired child-minus-parent
-    differences, so every K is a nested prefix of the same draw.
+    Uniform uses the first child outcome and no baseline; the child average
+    uses the first 16 child outcomes and no baseline; Sampled Counterfactual
+    Advantage at K uses the first K paired child-minus-parent differences, so
+    every K is a nested prefix of the same draw.
     """
     if estimator == UNIFORM_ESTIMATOR:
         return (float(child_outcomes[0]),)
+    if estimator == CHILD_AVERAGE_ESTIMATOR:
+        return tuple(
+            float(child) for child in child_outcomes[:MINIMUM_ROLLOUT_POOL_SIZE]
+        )
     rollout_count = int(estimator.removeprefix("mc_reset_k"))
     return tuple(
         float(child) - float(parent)
@@ -204,6 +244,17 @@ def _mean_estimated_credit(
     """Average one estimator's derived samples for a single action."""
     samples = estimator_credit_samples(parent_outcomes, child_outcomes, estimator)
     return math.fsum(samples) / len(samples)
+
+
+def informative_selection_depths(number_count: int) -> tuple[int, ...]:
+    """Return the decision depths whose rollouts can separate estimators.
+
+    The last decision, at depth `number_count - 2`, leaves one merge, so its
+    child rollouts are deterministic and every estimator ranks it exactly.
+    """
+    if number_count < 3:
+        raise ValueError("Selection needs at least three starting numbers")
+    return tuple(range(number_count - 2))
 
 
 def select_widest_credit_states(
@@ -312,6 +363,49 @@ def within_state_rank_fidelity(
     return spearman_rank_correlation(exact_ranks, estimated_ranks)
 
 
+def cross_state_rank_fidelity(
+    credit_states: Sequence[SelectedCreditState],
+    estimator: str,
+) -> float | None:
+    """Rank-correlate exact advantages and mean credits across all states."""
+    action_credits = [
+        credit for state in credit_states for credit in state.action_credits
+    ]
+    return spearman_rank_correlation(
+        [credit.exact_advantage for credit in action_credits],
+        [
+            _mean_estimated_credit(
+                credit.parent_outcomes, credit.child_outcomes, estimator
+            )
+            for credit in action_credits
+        ],
+    )
+
+
+def sign_agreement(
+    credit_states: Sequence[SelectedCreditState],
+    estimator: str,
+) -> SignAgreement:
+    """Count nonzero-advantage actions whose mean credit has the same sign.
+
+    A mean credit of exactly zero counts as disagreement, because it does not
+    tell a learner which way to move the action's probability.
+    """
+    agreeing = 0
+    scored = 0
+    for state in credit_states:
+        for credit in state.action_credits:
+            if credit.exact_advantage == 0.0:
+                continue
+            scored += 1
+            estimated = _mean_estimated_credit(
+                credit.parent_outcomes, credit.child_outcomes, estimator
+            )
+            if estimated * credit.exact_advantage > 0.0:
+                agreeing += 1
+    return SignAgreement(agreeing_action_count=agreeing, scored_action_count=scored)
+
+
 def stratum_balanced_rank_fidelity(
     credit_states: Sequence[SelectedCreditState],
     estimator: str,
@@ -376,6 +470,33 @@ def pivotal_action_detection(
     )
 
 
+def paired_fidelity_improvement(
+    bootstrap: ProblemClusteredFidelity,
+    *,
+    candidate: str,
+    comparator: str,
+) -> PairedFidelityImprovement:
+    """Compare two estimators replicate by replicate on the same draws."""
+    candidate_draws = bootstrap.by_estimator.get(candidate, ())
+    comparator_draws = bootstrap.by_estimator.get(comparator, ())
+    if not comparator_draws or len(candidate_draws) != len(comparator_draws):
+        raise ValueError(
+            f"Paired comparison needs equal nonempty draws for {candidate!r} "
+            f"and {comparator!r}"
+        )
+    improvements = [
+        candidate_fidelity - comparator_fidelity
+        for candidate_fidelity, comparator_fidelity in zip(
+            candidate_draws, comparator_draws, strict=True
+        )
+    ]
+    return PairedFidelityImprovement(
+        median_improvement=float(statistics.median(improvements)),
+        support=sum(improvement > 0.0 for improvement in improvements)
+        / len(improvements),
+    )
+
+
 def _resampled_state(
     state: SelectedCreditState,
     rng: random.Random,
@@ -428,8 +549,14 @@ def bootstrap_problem_clustered_fidelity(
     seed: int,
     stratum_balanced: bool = False,
     shared_parent_baseline: bool = False,
+    estimators: Sequence[str] | None = None,
+    metric: str = "within_state",
 ) -> ProblemClusteredFidelity:
     """Bootstrap whole problems and their raw rollout pools for each estimator.
+
+    `estimators` defaults to the Phase 3 order; `metric` chooses within-state
+    or cross-state fidelity. Neither changes the random draws, so different
+    metrics on the same seed score identical resamples.
 
     Steps:
     1. Group selected states by problem and draw those groups with replacement.
@@ -442,6 +569,13 @@ def bootstrap_problem_clustered_fidelity(
     """
     if replicates < 1:
         raise ValueError("replicates must be at least one")
+    if metric not in FIDELITY_METRICS:
+        raise ValueError(f"metric must be one of {FIDELITY_METRICS}, got {metric!r}")
+    if metric == "cross_state" and stratum_balanced:
+        raise ValueError("Stratum balancing applies only to within-state fidelity")
+    scored_estimators = (
+        PHASE3_ESTIMATOR_ORDER if estimators is None else tuple(estimators)
+    )
     validate_rollout_pool_shape(credit_states)
     states_by_problem: dict[Hashable, list[SelectedCreditState]] = {}
     for state in credit_states:
@@ -451,7 +585,7 @@ def bootstrap_problem_clustered_fidelity(
 
     rng = random.Random(seed)
     collected: dict[str, list[float]] = {
-        estimator: [] for estimator in PHASE3_ESTIMATOR_ORDER
+        estimator: [] for estimator in scored_estimators
     }
     problem_groups = tuple(states_by_problem.values())
     dropped = 0
@@ -474,11 +608,13 @@ def bootstrap_problem_clustered_fidelity(
         # Step 3: derive every estimator from that one draw.
         fidelity_by_estimator = {
             estimator: (
-                stratum_balanced_rank_fidelity(replica, estimator)
+                cross_state_rank_fidelity(replica, estimator)
+                if metric == "cross_state"
+                else stratum_balanced_rank_fidelity(replica, estimator)
                 if stratum_balanced
                 else within_state_rank_fidelity(replica, estimator)
             )
-            for estimator in PHASE3_ESTIMATOR_ORDER
+            for estimator in scored_estimators
         }
         if any(fidelity is None for fidelity in fidelity_by_estimator.values()):
             dropped += 1

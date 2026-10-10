@@ -5,6 +5,8 @@ import random
 import pytest
 
 from analysis.credit_estimator_fidelity import (
+    CHILD_AVERAGE_ESTIMATOR,
+    CONFIRMATORY_ESTIMATOR_ORDER,
     MINIMUM_ROLLOUT_POOL_SIZE,
     PHASE3_ESTIMATOR_ORDER,
     ROLLOUT_COST_BY_ESTIMATOR,
@@ -12,10 +14,13 @@ from analysis.credit_estimator_fidelity import (
     StateActionCredit,
     bootstrap_problem_clustered_fidelity,
     credit_states_at_depths,
+    cross_state_rank_fidelity,
     derive_estimator_pools,
+    estimator_credit_samples,
     nondegenerate_credit_states,
     pivotal_action_detection,
     select_widest_credit_states,
+    sign_agreement,
     stable_estimator_order,
     stratum_balanced_rank_fidelity,
     validate_rollout_pool_shape,
@@ -554,3 +559,125 @@ def test_bootstrap_draws_do_not_depend_on_estimator_iteration_order(monkeypatch)
     assert dict(in_reversed_order.by_estimator) == dict(
         in_canonical_order.by_estimator
     )
+
+
+def test_child_average_uses_sixteen_child_outcomes_without_a_baseline():
+    parent_outcomes = tuple(float(index) for index in range(POOL_SIZE))
+    child_outcomes = tuple(float(index) * 2 for index in range(POOL_SIZE))
+
+    assert estimator_credit_samples(
+        parent_outcomes, child_outcomes, CHILD_AVERAGE_ESTIMATOR
+    ) == child_outcomes[:16]
+    assert CONFIRMATORY_ESTIMATOR_ORDER == (
+        *PHASE3_ESTIMATOR_ORDER,
+        CHILD_AVERAGE_ESTIMATOR,
+    )
+
+
+def _easy_and_hard_states():
+    """Two problems whose state values differ but whose exact advantages match.
+
+    Each state shares one parent pool across its actions. Raw child outcomes
+    rank every easy-state action above every hard-state action, while the exact
+    advantages interleave, so only a baseline can align credit across states.
+    """
+    advantages = {"low": -0.125, "middle": 0.0, "high": 0.125}
+    easy_parent = _pool(0.75)
+    hard_parent = _pool(0.25)
+    easy = _state(
+        "easy-problem",
+        "easy-state",
+        0,
+        1.0,
+        advantages,
+        outcome_pools={
+            "low": (easy_parent, _pool(0.625)),
+            "middle": (easy_parent, _pool(0.75)),
+            "high": (easy_parent, _pool(0.875)),
+        },
+    )
+    hard = _state(
+        "hard-problem",
+        "hard-state",
+        0,
+        1.0,
+        advantages,
+        outcome_pools={
+            "low": (hard_parent, _pool(0.125)),
+            "middle": (hard_parent, _pool(0.25)),
+            "high": (hard_parent, _pool(0.375)),
+        },
+    )
+    return [easy, hard]
+
+
+def test_shared_baseline_cannot_change_within_state_ranks():
+    states = _easy_and_hard_states()
+
+    assert within_state_rank_fidelity(
+        states, "mc_reset_k16"
+    ) == within_state_rank_fidelity(states, CHILD_AVERAGE_ESTIMATOR)
+
+
+def test_cross_state_fidelity_credits_the_baseline_when_state_values_differ():
+    states = _easy_and_hard_states()
+
+    with_baseline = cross_state_rank_fidelity(states, "mc_reset_k16")
+    without_baseline = cross_state_rank_fidelity(states, CHILD_AVERAGE_ESTIMATOR)
+
+    assert with_baseline == pytest.approx(1.0)
+    assert without_baseline is not None
+    assert without_baseline < 0.5 < with_baseline
+
+
+def test_sign_agreement_scores_only_nonzero_exact_advantages():
+    states = _easy_and_hard_states()
+
+    agreement = sign_agreement(states, "mc_reset_k16")
+    child_average = sign_agreement(states, CHILD_AVERAGE_ESTIMATOR)
+
+    # The two zero-advantage actions are not scored; the other four are.
+    assert agreement.scored_action_count == 4
+    assert agreement.agreeing_action_count == 4
+    # Child averages are never negative, so they miss every negative advantage.
+    assert child_average.agreeing_action_count == 2
+    assert child_average.agreement_rate == pytest.approx(0.5)
+
+
+def test_cross_state_bootstrap_pairs_every_requested_estimator():
+    states = _easy_and_hard_states()
+
+    cross_state = bootstrap_problem_clustered_fidelity(
+        states,
+        replicates=20,
+        seed=3,
+        shared_parent_baseline=True,
+        estimators=CONFIRMATORY_ESTIMATOR_ORDER,
+        metric="cross_state",
+    )
+    within_state = bootstrap_problem_clustered_fidelity(
+        states,
+        replicates=20,
+        seed=3,
+        shared_parent_baseline=True,
+        estimators=CONFIRMATORY_ESTIMATOR_ORDER,
+    )
+
+    assert tuple(cross_state.by_estimator) == CONFIRMATORY_ESTIMATOR_ORDER
+    assert {len(draws) for draws in cross_state.by_estimator.values()} == {
+        20 - cross_state.dropped_replicate_count
+    }
+    assert within_state.by_estimator["mc_reset_k16"] == (
+        within_state.by_estimator[CHILD_AVERAGE_ESTIMATOR]
+    )
+    assert set(cross_state.by_estimator["mc_reset_k16"]) == {1.0}
+
+
+def test_bootstrap_rejects_an_unknown_metric():
+    with pytest.raises(ValueError, match="metric"):
+        bootstrap_problem_clustered_fidelity(
+            _easy_and_hard_states(),
+            replicates=1,
+            seed=1,
+            metric="unknown",
+        )

@@ -31,12 +31,14 @@ from analysis.conclusion_robustness_metrics import (
 from analysis.credit_estimator_fidelity import (
     PHASE3_ESTIMATOR_ORDER,
     ROLLOUT_COST_BY_ESTIMATOR,
+    PairedFidelityImprovement,
     ProblemClusteredFidelity,
     SelectedCreditState,
     StateActionCredit,
     bootstrap_problem_clustered_fidelity,
     credit_states_at_depths,
     nondegenerate_credit_states,
+    paired_fidelity_improvement,
     pivotal_action_detection,
     select_widest_credit_states,
     stable_estimator_order,
@@ -145,17 +147,25 @@ def select_phase3_validation_problems(
     validation_dataset_path: Path,
     *,
     count: int,
+    number_count: int = 4,
+    offset: int = 0,
 ) -> tuple[Phase3PilotProblem, ...]:
-    """Select a canonical-hash-ordered four-number validation subset."""
+    """Select a canonical-hash-ordered validation slice of one number count.
+
+    `offset` skips that many hash-ordered problems, so a later benchmark can
+    take the next unused rows after an earlier one's prefix.
+    """
     if count < 1:
         raise ValueError("count must be at least one")
+    if offset < 0:
+        raise ValueError("offset must not be negative")
 
     eligible_problems: list[Phase3PilotProblem] = []
     for source_row_index, line in enumerate(validation_dataset_path.read_text().splitlines()):
         if not line:
             continue
         dataset_row = json.loads(line)
-        if dataset_row["n_values"] != 4:
+        if dataset_row["n_values"] != number_count:
             continue
         eligible_problems.append(
             Phase3PilotProblem(
@@ -169,11 +179,14 @@ def select_phase3_validation_problems(
         )
 
     selected_problems = tuple(
-        sorted(eligible_problems, key=lambda problem: problem.canonical_hash)[:count]
+        sorted(eligible_problems, key=lambda problem: problem.canonical_hash)[
+            offset : offset + count
+        ]
     )
     if len(selected_problems) != count:
         raise ValueError(
-            f"Requested {count} four-number problems but found {len(selected_problems)}"
+            f"Requested {count} {number_count}-number problems after offset "
+            f"{offset} but found {len(selected_problems)}"
         )
     return selected_problems
 
@@ -346,30 +359,23 @@ def evaluate_stratified_gate(
     counterfactual_draws = bootstrap.by_estimator.get("mc_reset_k16", ())
     if not uniform_draws or len(uniform_draws) != len(counterfactual_draws):
         raise ValueError("Benchmark B needs paired Uniform and K=16 bootstrap draws")
-    paired_fidelity_improvements = tuple(
-        counterfactual_fidelity - uniform_fidelity
-        for counterfactual_fidelity, uniform_fidelity in zip(
-            counterfactual_draws, uniform_draws, strict=True
-        )
+    improvement = paired_fidelity_improvement(
+        bootstrap, candidate="mc_reset_k16", comparator="uniform"
     )
-    median_fidelity_improvement = float(median(paired_fidelity_improvements))
-    bootstrap_support = sum(
-        counterfactual_fidelity > uniform_fidelity
-        for counterfactual_fidelity, uniform_fidelity in zip(
-            counterfactual_draws, uniform_draws, strict=True
-        )
-    ) / len(uniform_draws)
     return Phase3StratifiedGate(
         decision=(
-            "CAPABLE"
-            if (
-                median_fidelity_improvement >= MINIMUM_MEDIAN_FIDELITY_IMPROVEMENT
-                and bootstrap_support >= MINIMUM_BOOTSTRAP_SUPPORT
-            )
-            else "NOT-DEMONSTRATED"
+            "CAPABLE" if passes_fidelity_gate(improvement) else "NOT-DEMONSTRATED"
         ),
-        median_fidelity_improvement=median_fidelity_improvement,
-        bootstrap_support=bootstrap_support,
+        median_fidelity_improvement=improvement.median_improvement,
+        bootstrap_support=improvement.support,
+    )
+
+
+def passes_fidelity_gate(improvement: PairedFidelityImprovement) -> bool:
+    """Apply the Phase 3 median-improvement and bootstrap-support thresholds."""
+    return (
+        improvement.median_improvement >= MINIMUM_MEDIAN_FIDELITY_IMPROVEMENT
+        and improvement.support >= MINIMUM_BOOTSTRAP_SUPPORT
     )
 
 
@@ -834,6 +840,8 @@ def sample_stratified_state_samples(
     args: argparse.Namespace,
     reasoning_dag: Any,
     evaluator: FloatPolicyEvaluator,
+    *,
+    depths: Sequence[int] = (0, 1, 2),
 ) -> tuple[StratifiedStateSample, ...]:
     """Select wide states and sample their raw parent and child rollout pools.
 
@@ -865,7 +873,7 @@ def sample_stratified_state_samples(
     }
 
     # Step 2: select one widest-spread state per requested depth.
-    selected = select_widest_credit_states(candidates)
+    selected = select_widest_credit_states(candidates, depths=depths)
 
     # Step 3: sample the raw pools every estimator is later derived from.
     samples: list[StratifiedStateSample] = []
@@ -1307,6 +1315,34 @@ def _write_stratified_plots(
     )
 
 
+def score_menu_averaged_policy_table(
+    scorer: Any,
+    reasoning_dag: Any,
+    *,
+    batch_size: int,
+) -> tuple[dict[State, dict[Action, float]], float]:
+    """Score every nonterminal state under each menu ordering and average them.
+
+    Returns the averaged action probabilities and the scoring wall time.
+    """
+    policy_table: dict[State, dict[Action, float]] = {
+        state: {} for state in reasoning_dag.topological_order() if not is_terminal(state)
+    }
+    scoring_started_at = time.perf_counter()
+    for menu_ordering_id in PHASE2_MENU_ORDERING_IDS:
+        for scored_state in scorer.score_states(
+            tuple(policy_table),
+            batch_size=batch_size,
+            menu_ordering_id=menu_ordering_id,
+        ):
+            for action, probability in scored_state.probabilities.items():
+                policy_table[scored_state.state][action] = (
+                    policy_table[scored_state.state].get(action, 0.0)
+                    + probability / len(PHASE2_MENU_ORDERING_IDS)
+                )
+    return policy_table, time.perf_counter() - scoring_started_at
+
+
 def run_stratified_benchmark(
     args: argparse.Namespace,
     *,
@@ -1364,22 +1400,9 @@ def run_stratified_benchmark(
             )
         else:
             assert scorer is not None
-            policy_table = {
-                state: {} for state in reasoning_dag.topological_order() if not is_terminal(state)
-            }
-            scoring_started_at = time.perf_counter()
-            for menu_ordering_id in PHASE2_MENU_ORDERING_IDS:
-                for scored_state in scorer.score_states(
-                    tuple(policy_table),
-                    batch_size=args.batch_size,
-                    menu_ordering_id=menu_ordering_id,
-                ):
-                    for action, probability in scored_state.probabilities.items():
-                        policy_table[scored_state.state][action] = (
-                            policy_table[scored_state.state].get(action, 0.0)
-                            + probability / len(PHASE2_MENU_ORDERING_IDS)
-                        )
-            scoring_duration_seconds = time.perf_counter() - scoring_started_at
+            policy_table, scoring_duration_seconds = score_menu_averaged_policy_table(
+                scorer, reasoning_dag, batch_size=args.batch_size
+            )
             checkpoint = {
                 "checkpoint_configuration": manifest["checkpoint_configuration"],
                 "scorer_metadata": manifest["scorer_metadata"],

@@ -1,0 +1,5923 @@
+{
+  "artifact_version": "1.0",
+  "five_number_prefix_projections": {
+    "20": {
+      "projected_cost_usd": 1.0908730158730158,
+      "projected_hours": 4.545304232804233
+    },
+    "5": {
+      "projected_cost_usd": 0.2425170068027211,
+      "projected_hours": 1.0104875283446713
+    },
+    "50": {
+      "projected_cost_usd": 2.7820861678004536,
+      "projected_hours": 11.592025699168557
+    }
+  },
+  "hourly_rate_usd": 0.24,
+  "maximum_limit_exceeded_fraction": 0.05,
+  "measured_state_scorings_per_second": 5.88,
+  "menu_ordering_count": 5,
+  "problems": [
+    {
+      "canonical_hash": "008f437c8e7eb82bb77257fc79768780",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 303,
+        "3": 1243
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3216,
+      "nonterminal_state_count": 1578,
+      "oracle_seconds": 0.10711350000929087,
+      "projected_scoring_hours": 0.3727324263038549,
+      "source_row_index": 304
+    },
+    {
+      "canonical_hash": "01308bac9cc86d03b3e3a525342bcebe",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 166,
+        "3": 654
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1749,
+      "nonterminal_state_count": 844,
+      "oracle_seconds": 0.05847062496468425,
+      "projected_scoring_hours": 0.1993575207860922,
+      "source_row_index": 332
+    },
+    {
+      "canonical_hash": "03431afc1f3a0de0b872bbe250fefb6e",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 169,
+        "3": 644
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1652,
+      "nonterminal_state_count": 837,
+      "oracle_seconds": 0.0574089580331929,
+      "projected_scoring_hours": 0.19770408163265307,
+      "source_row_index": 257
+    },
+    {
+      "canonical_hash": "05694ae10797848206b432413202beef",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 146,
+        "3": 481
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1065,
+      "nonterminal_state_count": 651,
+      "oracle_seconds": 0.05598779104184359,
+      "projected_scoring_hours": 0.15376984126984128,
+      "source_row_index": 329
+    },
+    {
+      "canonical_hash": "07a69674d673dcaa18a1971df60ee4cd",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 109,
+        "3": 230
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 502,
+      "nonterminal_state_count": 368,
+      "oracle_seconds": 0.029311749967746437,
+      "projected_scoring_hours": 0.08692365835222979,
+      "source_row_index": 330
+    },
+    {
+      "canonical_hash": "08a64efc71ca9165fb2da88aab76287e",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 137,
+        "3": 498
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1311,
+      "nonterminal_state_count": 654,
+      "oracle_seconds": 0.04594858398195356,
+      "projected_scoring_hours": 0.1544784580498866,
+      "source_row_index": 224
+    },
+    {
+      "canonical_hash": "08cc83716ae32aaa7a64ca13e0888ec3",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 288,
+        "3": 1110
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2786,
+      "nonterminal_state_count": 1435,
+      "oracle_seconds": 0.09933341696159914,
+      "projected_scoring_hours": 0.33895502645502645,
+      "source_row_index": 221
+    },
+    {
+      "canonical_hash": "0a545ec39e1af8414c5acb243bcd29a7",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 114,
+        "3": 347
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 814,
+      "nonterminal_state_count": 483,
+      "oracle_seconds": 0.034374333976302296,
+      "projected_scoring_hours": 0.11408730158730158,
+      "source_row_index": 176
+    },
+    {
+      "canonical_hash": "0b8024141f0223e88f43574ad0cbd6ae",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 245,
+        "3": 901
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2312,
+      "nonterminal_state_count": 1175,
+      "oracle_seconds": 0.08480675000464544,
+      "projected_scoring_hours": 0.2775415721844293,
+      "source_row_index": 190
+    },
+    {
+      "canonical_hash": "0f05dcf963f7de563bae57840cbdb96f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 281,
+        "3": 1069
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2694,
+      "nonterminal_state_count": 1386,
+      "oracle_seconds": 0.09851541701937094,
+      "projected_scoring_hours": 0.3273809523809524,
+      "source_row_index": 206
+    },
+    {
+      "canonical_hash": "11e216c4c08f20031676b0b683c26d03",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 170,
+        "3": 692
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1900,
+      "nonterminal_state_count": 883,
+      "oracle_seconds": 0.05872795800678432,
+      "projected_scoring_hours": 0.20856953892668179,
+      "source_row_index": 276
+    },
+    {
+      "canonical_hash": "13caa076d81b23a87dbf74a41bae2a7b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 188,
+        "3": 516
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1092,
+      "nonterminal_state_count": 739,
+      "oracle_seconds": 0.05677999998442829,
+      "projected_scoring_hours": 0.17455593348450493,
+      "source_row_index": 199
+    },
+    {
+      "canonical_hash": "14193505d3628e5b85f784e0fba50595",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 169,
+        "3": 673
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1716,
+      "nonterminal_state_count": 863,
+      "oracle_seconds": 0.05823145800968632,
+      "projected_scoring_hours": 0.20384542705971279,
+      "source_row_index": 201
+    },
+    {
+      "canonical_hash": "14621d682b03056ff720398e306655fe",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 295,
+        "3": 1132
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2630,
+      "nonterminal_state_count": 1462,
+      "oracle_seconds": 0.10240774997510016,
+      "projected_scoring_hours": 0.3453325774754346,
+      "source_row_index": 277
+    },
+    {
+      "canonical_hash": "14e74f7bb590296b0ecd792364ad0284",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 138,
+        "3": 510
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1339,
+      "nonterminal_state_count": 667,
+      "oracle_seconds": 0.047291249968111515,
+      "projected_scoring_hours": 0.15754913076341648,
+      "source_row_index": 212
+    },
+    {
+      "canonical_hash": "172f71ca985c830305734128915a67bd",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 288,
+        "3": 1077
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2660,
+      "nonterminal_state_count": 1396,
+      "oracle_seconds": 0.10259029205190018,
+      "projected_scoring_hours": 0.32974300831443687,
+      "source_row_index": 194
+    },
+    {
+      "canonical_hash": "183c3d402cac0227f9e54def9d1707f6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 121,
+        "3": 389
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 887,
+      "nonterminal_state_count": 530,
+      "oracle_seconds": 0.037329332961235195,
+      "projected_scoring_hours": 0.12518896447467875,
+      "source_row_index": 169
+    },
+    {
+      "canonical_hash": "184331568bc85eeaa6db78511b2265ae",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 222,
+        "3": 675
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1439,
+      "nonterminal_state_count": 937,
+      "oracle_seconds": 0.06941470800666139,
+      "projected_scoring_hours": 0.22132464096749813,
+      "source_row_index": 324
+    },
+    {
+      "canonical_hash": "1961ab6abf8c325095f3d7a38892f5ee",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 300,
+        "3": 1193
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3002,
+      "nonterminal_state_count": 1524,
+      "oracle_seconds": 0.10572962497826666,
+      "projected_scoring_hours": 0.3599773242630386,
+      "source_row_index": 202
+    },
+    {
+      "canonical_hash": "19c3c066fd8b6e71a1562dc99968647d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 169,
+        "3": 630
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1494,
+      "nonterminal_state_count": 831,
+      "oracle_seconds": 0.05592212500050664,
+      "projected_scoring_hours": 0.19628684807256236,
+      "source_row_index": 232
+    },
+    {
+      "canonical_hash": "1a621d818459ab3da76a716983b7c6b6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 166,
+        "3": 620
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1656,
+      "nonterminal_state_count": 807,
+      "oracle_seconds": 0.05633041600231081,
+      "projected_scoring_hours": 0.19061791383219956,
+      "source_row_index": 269
+    },
+    {
+      "canonical_hash": "1b633169ed8d1054009171e87e700607",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 297,
+        "3": 1138
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2648,
+      "nonterminal_state_count": 1475,
+      "oracle_seconds": 0.10166908300016075,
+      "projected_scoring_hours": 0.34840325018896445,
+      "source_row_index": 275
+    },
+    {
+      "canonical_hash": "1c279a8e7537deea071bd28a8737efc8",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 169,
+        "3": 662
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1762,
+      "nonterminal_state_count": 853,
+      "oracle_seconds": 0.05822854198049754,
+      "projected_scoring_hours": 0.20148337112622827,
+      "source_row_index": 321
+    },
+    {
+      "canonical_hash": "1df832df4c9e9a4de88a2ded9fcaa3bc",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 272,
+        "3": 1001
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2445,
+      "nonterminal_state_count": 1305,
+      "oracle_seconds": 0.09261624998180196,
+      "projected_scoring_hours": 0.3082482993197279,
+      "source_row_index": 310
+    },
+    {
+      "canonical_hash": "1ee87e55f90eeed7974f1530437251eb",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 170,
+        "3": 682
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1828,
+      "nonterminal_state_count": 873,
+      "oracle_seconds": 0.059490624989848584,
+      "projected_scoring_hours": 0.2062074829931973,
+      "source_row_index": 209
+    },
+    {
+      "canonical_hash": "1f2f6ea51d562147e7d3d936687566c3",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 137,
+        "3": 452
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 983,
+      "nonterminal_state_count": 611,
+      "oracle_seconds": 0.04362879099790007,
+      "projected_scoring_hours": 0.14432161753590325,
+      "source_row_index": 200
+    },
+    {
+      "canonical_hash": "1f388f11f312b482b4dc1aa4dfd724b0",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 138,
+        "3": 508
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1308,
+      "nonterminal_state_count": 665,
+      "oracle_seconds": 0.04605254204943776,
+      "projected_scoring_hours": 0.15707671957671956,
+      "source_row_index": 279
+    },
+    {
+      "canonical_hash": "229e753de94df5b46181238963a877b6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 171,
+        "3": 692
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1837,
+      "nonterminal_state_count": 884,
+      "oracle_seconds": 0.058332958025857806,
+      "projected_scoring_hours": 0.20880574452003026,
+      "source_row_index": 297
+    },
+    {
+      "canonical_hash": "231a215035ef5fd2869bc43c86aa19e6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 288,
+        "3": 1115
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2821,
+      "nonterminal_state_count": 1434,
+      "oracle_seconds": 0.09892670903354883,
+      "projected_scoring_hours": 0.338718820861678,
+      "source_row_index": 256
+    },
+    {
+      "canonical_hash": "23af068756854d6a5a9d44e08288ff86",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 138,
+        "3": 481
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1157,
+      "nonterminal_state_count": 638,
+      "oracle_seconds": 0.04384504200424999,
+      "projected_scoring_hours": 0.1506991685563114,
+      "source_row_index": 226
+    },
+    {
+      "canonical_hash": "23fcad1e8efcd6955b65da7a77ae40aa",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 153,
+        "3": 589
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1527,
+      "nonterminal_state_count": 763,
+      "oracle_seconds": 0.0517864580033347,
+      "projected_scoring_hours": 0.18022486772486773,
+      "source_row_index": 195
+    },
+    {
+      "canonical_hash": "24e885bd35f22163d011720120c44346",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 279,
+        "3": 1070
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2729,
+      "nonterminal_state_count": 1380,
+      "oracle_seconds": 0.09588520805118605,
+      "projected_scoring_hours": 0.3259637188208617,
+      "source_row_index": 289
+    },
+    {
+      "canonical_hash": "28f54b6f0644c166df8bd803f22fdd27",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 280,
+        "3": 1079
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2695,
+      "nonterminal_state_count": 1390,
+      "oracle_seconds": 0.09544079197803512,
+      "projected_scoring_hours": 0.3283257747543462,
+      "source_row_index": 287
+    },
+    {
+      "canonical_hash": "2cc89434bceeaff9db0aed40f7c2b963",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 293,
+        "3": 1082
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2428,
+      "nonterminal_state_count": 1411,
+      "oracle_seconds": 0.09936366695910692,
+      "projected_scoring_hours": 0.33328609221466365,
+      "source_row_index": 286
+    },
+    {
+      "canonical_hash": "2dab74168d91a6c05e6866ce4d63d23f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 299,
+        "3": 1210
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3174,
+      "nonterminal_state_count": 1547,
+      "oracle_seconds": 0.10643966699717566,
+      "projected_scoring_hours": 0.36541005291005296,
+      "source_row_index": 223
+    },
+    {
+      "canonical_hash": "2fa9011616d3292896a5096ce296a418",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 230,
+        "3": 576
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1167,
+      "nonterminal_state_count": 846,
+      "oracle_seconds": 0.06795570801477879,
+      "projected_scoring_hours": 0.19982993197278912,
+      "source_row_index": 305
+    },
+    {
+      "canonical_hash": "3022cbd49748447d36487bc1f6f3e66b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 17,
+        "2": 97,
+        "3": 260
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 593,
+      "nonterminal_state_count": 375,
+      "oracle_seconds": 0.028141665970906615,
+      "projected_scoring_hours": 0.08857709750566894,
+      "source_row_index": 280
+    },
+    {
+      "canonical_hash": "308ce46080383fe20dad93229d1e382a",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 17,
+        "2": 127,
+        "3": 463
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1259,
+      "nonterminal_state_count": 609,
+      "oracle_seconds": 0.0446907079895027,
+      "projected_scoring_hours": 0.14384920634920637,
+      "source_row_index": 219
+    },
+    {
+      "canonical_hash": "30a79c2efa50267225943385d16664c1",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 13,
+        "2": 99,
+        "3": 370
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 944,
+      "nonterminal_state_count": 484,
+      "oracle_seconds": 0.03119937499286607,
+      "projected_scoring_hours": 0.11432350718065003,
+      "source_row_index": 216
+    },
+    {
+      "canonical_hash": "32ee20c341aa841f959b52e3aa360f20",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 171,
+        "3": 689
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1869,
+      "nonterminal_state_count": 884,
+      "oracle_seconds": 0.05812825000612065,
+      "projected_scoring_hours": 0.20880574452003026,
+      "source_row_index": 180
+    },
+    {
+      "canonical_hash": "33849ba556437c83e099c2bfbaf6a48c",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 166,
+        "3": 653
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1761,
+      "nonterminal_state_count": 845,
+      "oracle_seconds": 0.055777041998226196,
+      "projected_scoring_hours": 0.19959372637944067,
+      "source_row_index": 187
+    },
+    {
+      "canonical_hash": "339c7465b4db16b26970bdd5be250b09",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 224,
+        "3": 732
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1676,
+      "nonterminal_state_count": 997,
+      "oracle_seconds": 0.07187612500274554,
+      "projected_scoring_hours": 0.23549697656840515,
+      "source_row_index": 185
+    },
+    {
+      "canonical_hash": "33e7221ee63429f1470ad6c3d4d2b485",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 10,
+        "2": 61,
+        "3": 195
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 492,
+      "nonterminal_state_count": 276,
+      "oracle_seconds": 0.017752790998201817,
+      "projected_scoring_hours": 0.06519274376417233,
+      "source_row_index": 254
+    },
+    {
+      "canonical_hash": "39c1a3144780c41c631d2f7fdad9e3f1",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 240,
+        "3": 862
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2161,
+      "nonterminal_state_count": 1130,
+      "oracle_seconds": 0.0831875839503482,
+      "projected_scoring_hours": 0.2669123204837491,
+      "source_row_index": 274
+    },
+    {
+      "canonical_hash": "3a72003eef053bc06a5dc90565c6f314",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 205,
+        "3": 642
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1369,
+      "nonterminal_state_count": 875,
+      "oracle_seconds": 0.06464833399513736,
+      "projected_scoring_hours": 0.20667989417989419,
+      "source_row_index": 325
+    },
+    {
+      "canonical_hash": "3da374cb2e5d404a4f0c3557b7d4e945",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 297,
+        "3": 1151
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2783,
+      "nonterminal_state_count": 1479,
+      "oracle_seconds": 0.10188475000904873,
+      "projected_scoring_hours": 0.3493480725623583,
+      "source_row_index": 211
+    },
+    {
+      "canonical_hash": "3f8b5b99dd9c49cea3f714c64eaca1e0",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 294,
+        "3": 1169
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2976,
+      "nonterminal_state_count": 1494,
+      "oracle_seconds": 0.10738416702952236,
+      "projected_scoring_hours": 0.35289115646258506,
+      "source_row_index": 316
+    },
+    {
+      "canonical_hash": "42a14b3b123b05be35c613aff01f3389",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 299,
+        "3": 1107
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2353,
+      "nonterminal_state_count": 1445,
+      "oracle_seconds": 0.12115004198858514,
+      "projected_scoring_hours": 0.341317082388511,
+      "source_row_index": 307
+    },
+    {
+      "canonical_hash": "468f07fb3f61e21168729869d28a8614",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 128,
+        "3": 391
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 910,
+      "nonterminal_state_count": 549,
+      "oracle_seconds": 0.03868104104185477,
+      "projected_scoring_hours": 0.1296768707482993,
+      "source_row_index": 205
+    },
+    {
+      "canonical_hash": "46a1e2fb6f1ce10b65296506db604fb7",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 298,
+        "3": 1177
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2897,
+      "nonterminal_state_count": 1509,
+      "oracle_seconds": 0.10335533297620714,
+      "projected_scoring_hours": 0.3564342403628118,
+      "source_row_index": 230
+    },
+    {
+      "canonical_hash": "476672545e62eb53803e7ba820b9cc3e",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 159,
+        "3": 591
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1513,
+      "nonterminal_state_count": 773,
+      "oracle_seconds": 0.052029917016625404,
+      "projected_scoring_hours": 0.18258692365835225,
+      "source_row_index": 306
+    },
+    {
+      "canonical_hash": "479d66e50e6b4e39e4e01a3c9be19535",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 17,
+        "2": 111,
+        "3": 351
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 925,
+      "nonterminal_state_count": 480,
+      "oracle_seconds": 0.035308208025526255,
+      "projected_scoring_hours": 0.11337868480725624,
+      "source_row_index": 255
+    },
+    {
+      "canonical_hash": "4d5b74f4c3260f1d948cecac81bf11a1",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 299,
+        "3": 1199
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3070,
+      "nonterminal_state_count": 1532,
+      "oracle_seconds": 0.10431787499692291,
+      "projected_scoring_hours": 0.3618669690098262,
+      "source_row_index": 210
+    },
+    {
+      "canonical_hash": "4dd156bb4f9b72cfcd83fdc0cdf8acd3",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 168,
+        "3": 645
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1609,
+      "nonterminal_state_count": 834,
+      "oracle_seconds": 0.055972541973460466,
+      "projected_scoring_hours": 0.1969954648526077,
+      "source_row_index": 167
+    },
+    {
+      "canonical_hash": "4e1a26255e11f8fdb8df1ed1c25390fa",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 303,
+        "3": 1190
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2773,
+      "nonterminal_state_count": 1529,
+      "oracle_seconds": 0.10529354098252952,
+      "projected_scoring_hours": 0.36115835222978077,
+      "source_row_index": 262
+    },
+    {
+      "canonical_hash": "50aed0f8808be533038e73d7656f3d4d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 169,
+        "3": 686
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1897,
+      "nonterminal_state_count": 876,
+      "oracle_seconds": 0.058385707961861044,
+      "projected_scoring_hours": 0.20691609977324263,
+      "source_row_index": 231
+    },
+    {
+      "canonical_hash": "55a9995edcda46a529aabf4e17365c46",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 298,
+        "3": 1210
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3186,
+      "nonterminal_state_count": 1542,
+      "oracle_seconds": 0.1058776670251973,
+      "projected_scoring_hours": 0.36422902494331066,
+      "source_row_index": 326
+    },
+    {
+      "canonical_hash": "55ce5b9898981686d68405848704ef4a",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 305,
+        "3": 1278
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3355,
+      "nonterminal_state_count": 1614,
+      "oracle_seconds": 0.10868800000753254,
+      "projected_scoring_hours": 0.3812358276643991,
+      "source_row_index": 235
+    },
+    {
+      "canonical_hash": "562df41c5161c3f307e4e715516fd695",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 301,
+        "3": 1083
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2457,
+      "nonterminal_state_count": 1416,
+      "oracle_seconds": 0.09950687503442168,
+      "projected_scoring_hours": 0.3344671201814059,
+      "source_row_index": 245
+    },
+    {
+      "canonical_hash": "5640db49dcba3419fa6650cc17fcdf9b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 296,
+        "3": 1059
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2268,
+      "nonterminal_state_count": 1389,
+      "oracle_seconds": 0.09925295895664021,
+      "projected_scoring_hours": 0.32808956916099774,
+      "source_row_index": 309
+    },
+    {
+      "canonical_hash": "58b3eff27ed5fccb776da44f0d2025fc",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 132,
+        "3": 419
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 937,
+      "nonterminal_state_count": 576,
+      "oracle_seconds": 0.04005495802266523,
+      "projected_scoring_hours": 0.13605442176870747,
+      "source_row_index": 207
+    },
+    {
+      "canonical_hash": "599fec38ede0c99386b9b4145cb41806",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 245,
+        "3": 924
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2377,
+      "nonterminal_state_count": 1197,
+      "oracle_seconds": 0.08457995898788795,
+      "projected_scoring_hours": 0.28273809523809523,
+      "source_row_index": 172
+    },
+    {
+      "canonical_hash": "59e4bec34e670aafb171458bd4452fc8",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 120,
+        "3": 376
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 836,
+      "nonterminal_state_count": 516,
+      "oracle_seconds": 0.036823917005676776,
+      "projected_scoring_hours": 0.12188208616780045,
+      "source_row_index": 253
+    },
+    {
+      "canonical_hash": "5affcfeb063d7dede31ccb569b2f4b43",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 19,
+        "2": 136,
+        "3": 464
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1090,
+      "nonterminal_state_count": 621,
+      "oracle_seconds": 0.042907125025521964,
+      "projected_scoring_hours": 0.14668367346938774,
+      "source_row_index": 295
+    },
+    {
+      "canonical_hash": "5c3bcb124c0ce83ad6675ed54fe63215",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 13,
+        "2": 99,
+        "3": 371
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1007,
+      "nonterminal_state_count": 484,
+      "oracle_seconds": 0.03128579200711101,
+      "projected_scoring_hours": 0.11432350718065003,
+      "source_row_index": 173
+    },
+    {
+      "canonical_hash": "5d1d7a3fe08b3ae75d1221151fd2eb1d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 123,
+        "3": 368
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 804,
+      "nonterminal_state_count": 512,
+      "oracle_seconds": 0.0372903750394471,
+      "projected_scoring_hours": 0.12093726379440665,
+      "source_row_index": 318
+    },
+    {
+      "canonical_hash": "603af2654e65b2f3e58b7a508bb0c11d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 11,
+        "2": 69,
+        "3": 267
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 740,
+      "nonterminal_state_count": 348,
+      "oracle_seconds": 0.022110291989520192,
+      "projected_scoring_hours": 0.08219954648526077,
+      "source_row_index": 285
+    },
+    {
+      "canonical_hash": "60ca566805e6af1a762fe59486dcaa5b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 161,
+        "3": 625
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1706,
+      "nonterminal_state_count": 821,
+      "oracle_seconds": 0.05534533300669864,
+      "projected_scoring_hours": 0.19392479213907785,
+      "source_row_index": 242
+    },
+    {
+      "canonical_hash": "631ce1e2ca450a316982412182191be3",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 244,
+        "3": 880
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2237,
+      "nonterminal_state_count": 1153,
+      "oracle_seconds": 0.08455887500895187,
+      "projected_scoring_hours": 0.2723450491307634,
+      "source_row_index": 217
+    },
+    {
+      "canonical_hash": "6860eb6ea10f341f59d8e3fc5237e4e5",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 226,
+        "3": 807
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2071,
+      "nonterminal_state_count": 1062,
+      "oracle_seconds": 0.07851820799987763,
+      "projected_scoring_hours": 0.2508503401360544,
+      "source_row_index": 323
+    },
+    {
+      "canonical_hash": "69f9029d04fab9e08e779bb17bbbfdb1",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 168,
+        "3": 641
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1566,
+      "nonterminal_state_count": 830,
+      "oracle_seconds": 0.05545158399036154,
+      "projected_scoring_hours": 0.19605064247921392,
+      "source_row_index": 283
+    },
+    {
+      "canonical_hash": "6ac154854bf15f15ae4a9959eef4986c",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 244,
+        "3": 830
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1827,
+      "nonterminal_state_count": 1105,
+      "oracle_seconds": 0.07906433299649507,
+      "projected_scoring_hours": 0.2610071806500378,
+      "source_row_index": 300
+    },
+    {
+      "canonical_hash": "6c586ad40c14f40b7b20b6fa6298ad10",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 303,
+        "3": 1241
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3179,
+      "nonterminal_state_count": 1576,
+      "oracle_seconds": 0.10684362502070144,
+      "projected_scoring_hours": 0.37226001511715795,
+      "source_row_index": 220
+    },
+    {
+      "canonical_hash": "6d3758201025f0963276369dd1e9cd09",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 297,
+        "3": 1175
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2857,
+      "nonterminal_state_count": 1503,
+      "oracle_seconds": 0.10406729101669043,
+      "projected_scoring_hours": 0.3550170068027211,
+      "source_row_index": 237
+    },
+    {
+      "canonical_hash": "6e41dfe94f5cb46f219d1eb4e0f25312",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 168,
+        "3": 662
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1719,
+      "nonterminal_state_count": 852,
+      "oracle_seconds": 0.05852991697611287,
+      "projected_scoring_hours": 0.20124716553287983,
+      "source_row_index": 294
+    },
+    {
+      "canonical_hash": "6ef138953b25783973affc06b65cf542",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 282,
+        "3": 1055
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2622,
+      "nonterminal_state_count": 1379,
+      "oracle_seconds": 0.09566795802675188,
+      "projected_scoring_hours": 0.32572751322751325,
+      "source_row_index": 281
+    },
+    {
+      "canonical_hash": "6f494604d294bdbec0c4ac1d5c8836cb",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 13,
+        "2": 97,
+        "3": 349
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 920,
+      "nonterminal_state_count": 466,
+      "oracle_seconds": 0.03028904099483043,
+      "projected_scoring_hours": 0.11007180650037793,
+      "source_row_index": 303
+    },
+    {
+      "canonical_hash": "703006472aaff548608189e8eaa966ca",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 300,
+        "3": 1194
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2915,
+      "nonterminal_state_count": 1525,
+      "oracle_seconds": 0.10745591699378565,
+      "projected_scoring_hours": 0.360213529856387,
+      "source_row_index": 239
+    },
+    {
+      "canonical_hash": "73da25a2a2f6f7d5b020007d4404da57",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 168,
+        "3": 666
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1770,
+      "nonterminal_state_count": 855,
+      "oracle_seconds": 0.05910395795945078,
+      "projected_scoring_hours": 0.20195578231292516,
+      "source_row_index": 229
+    },
+    {
+      "canonical_hash": "7512a962325a50d91ea5a0d4b48c9c64",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 300,
+        "3": 1194
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3003,
+      "nonterminal_state_count": 1525,
+      "oracle_seconds": 0.10601774998940527,
+      "projected_scoring_hours": 0.360213529856387,
+      "source_row_index": 311
+    },
+    {
+      "canonical_hash": "7742d94d05f6aede0b8002af5f69d71a",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 170,
+        "3": 672
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1772,
+      "nonterminal_state_count": 865,
+      "oracle_seconds": 0.057388458983041346,
+      "projected_scoring_hours": 0.20431783824640967,
+      "source_row_index": 292
+    },
+    {
+      "canonical_hash": "777a21409c29a3c05bec48f48a4563f6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 19,
+        "2": 151,
+        "3": 572
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1492,
+      "nonterminal_state_count": 743,
+      "oracle_seconds": 0.04978587501682341,
+      "projected_scoring_hours": 0.17550075585789873,
+      "source_row_index": 259
+    },
+    {
+      "canonical_hash": "78180e481bfc1227f9e6760a6ac7d24d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 154,
+        "3": 598
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1611,
+      "nonterminal_state_count": 779,
+      "oracle_seconds": 0.05265979201067239,
+      "projected_scoring_hours": 0.18400415721844293,
+      "source_row_index": 252
+    },
+    {
+      "canonical_hash": "79d7a4a7e636f02bcefdc3bd9a7e2e1f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 281,
+        "3": 1005
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2189,
+      "nonterminal_state_count": 1317,
+      "oracle_seconds": 0.09510729199973866,
+      "projected_scoring_hours": 0.3110827664399093,
+      "source_row_index": 215
+    },
+    {
+      "canonical_hash": "7b4806ccbba5c7bc7417ef0ff3f21f71",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 245,
+        "3": 904
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2263,
+      "nonterminal_state_count": 1180,
+      "oracle_seconds": 0.08368829096434638,
+      "projected_scoring_hours": 0.27872260015117156,
+      "source_row_index": 251
+    },
+    {
+      "canonical_hash": "7e08d6a8b6465305ac9e379b6fc48f39",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 226,
+        "3": 803
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1902,
+      "nonterminal_state_count": 1058,
+      "oracle_seconds": 0.0757158329943195,
+      "projected_scoring_hours": 0.24990551776266062,
+      "source_row_index": 258
+    },
+    {
+      "canonical_hash": "8509c9f9254bcdab5c01e48149bc0fb5",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 300,
+        "3": 1154
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2642,
+      "nonterminal_state_count": 1494,
+      "oracle_seconds": 0.10245495801791549,
+      "projected_scoring_hours": 0.35289115646258506,
+      "source_row_index": 188
+    },
+    {
+      "canonical_hash": "856f3bc40771e4fcd600dec9a0818c1e",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 284,
+        "3": 1117
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2847,
+      "nonterminal_state_count": 1433,
+      "oracle_seconds": 0.11563004099298269,
+      "projected_scoring_hours": 0.33848261526832957,
+      "source_row_index": 238
+    },
+    {
+      "canonical_hash": "86cecf6035c92997207cf9b4c0bd0328",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 278,
+        "3": 1013
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2177,
+      "nonterminal_state_count": 1329,
+      "oracle_seconds": 0.09240158298052847,
+      "projected_scoring_hours": 0.3139172335600907,
+      "source_row_index": 183
+    },
+    {
+      "canonical_hash": "870b3a8a8d2af4b03da124bb53a9ff3f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 245,
+        "3": 926
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2398,
+      "nonterminal_state_count": 1200,
+      "oracle_seconds": 0.08621308405417949,
+      "projected_scoring_hours": 0.2834467120181406,
+      "source_row_index": 315
+    },
+    {
+      "canonical_hash": "89321d7352eac874bb3bc248a99b75a8",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 169,
+        "3": 665
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1721,
+      "nonterminal_state_count": 855,
+      "oracle_seconds": 0.05724354198900983,
+      "projected_scoring_hours": 0.20195578231292516,
+      "source_row_index": 268
+    },
+    {
+      "canonical_hash": "8ce9ded2f42aefdc3d30826195a5ab83",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 245,
+        "3": 920
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2361,
+      "nonterminal_state_count": 1193,
+      "oracle_seconds": 0.08508091600378975,
+      "projected_scoring_hours": 0.28179327286470146,
+      "source_row_index": 319
+    },
+    {
+      "canonical_hash": "8d5c054835fc07ff9bdb84b94d9f1b9a",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 151,
+        "3": 542
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1377,
+      "nonterminal_state_count": 716,
+      "oracle_seconds": 0.04858487501041964,
+      "projected_scoring_hours": 0.16912320483749055,
+      "source_row_index": 272
+    },
+    {
+      "canonical_hash": "90dbe2a131ef7bd64ab504f0de50bbd9",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 169,
+        "3": 674
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1770,
+      "nonterminal_state_count": 864,
+      "oracle_seconds": 0.059255875006783754,
+      "projected_scoring_hours": 0.20408163265306126,
+      "source_row_index": 236
+    },
+    {
+      "canonical_hash": "914fb7a6902075327c3806169f571611",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 292,
+        "3": 1154
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2864,
+      "nonterminal_state_count": 1478,
+      "oracle_seconds": 0.1016918329987675,
+      "projected_scoring_hours": 0.34911186696900987,
+      "source_row_index": 240
+    },
+    {
+      "canonical_hash": "9289efa433ff5c72f6193c0ace51f664",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 282,
+        "3": 1101
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2728,
+      "nonterminal_state_count": 1415,
+      "oracle_seconds": 0.09741066698916256,
+      "projected_scoring_hours": 0.3342309145880574,
+      "source_row_index": 178
+    },
+    {
+      "canonical_hash": "92ffaa27e43b2ef68cbc079dd5d83737",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 298,
+        "3": 1153
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2866,
+      "nonterminal_state_count": 1483,
+      "oracle_seconds": 0.1017508750082925,
+      "projected_scoring_hours": 0.35029289493575205,
+      "source_row_index": 203
+    },
+    {
+      "canonical_hash": "934de58af335447eba0ef38c74b20306",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 278,
+        "3": 919
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1926,
+      "nonterminal_state_count": 1240,
+      "oracle_seconds": 0.08986437501152977,
+      "projected_scoring_hours": 0.29289493575207864,
+      "source_row_index": 320
+    },
+    {
+      "canonical_hash": "93a1e954a37549b2b41c0556a7f8cb9a",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 302,
+        "3": 1255
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3366,
+      "nonterminal_state_count": 1589,
+      "oracle_seconds": 0.10905804100912064,
+      "projected_scoring_hours": 0.3753306878306878,
+      "source_row_index": 196
+    },
+    {
+      "canonical_hash": "945befbc512f396367b282602858aa02",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 289,
+        "3": 998
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2106,
+      "nonterminal_state_count": 1321,
+      "oracle_seconds": 0.0939267500070855,
+      "projected_scoring_hours": 0.31202758881330306,
+      "source_row_index": 181
+    },
+    {
+      "canonical_hash": "96dc8a7523c77e8d161ddc489dbc23eb",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 162,
+        "3": 609
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1603,
+      "nonterminal_state_count": 793,
+      "oracle_seconds": 0.05503524997038767,
+      "projected_scoring_hours": 0.18731103552532125,
+      "source_row_index": 193
+    },
+    {
+      "canonical_hash": "98e106026bdc0991d22e2367723a97f5",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 302,
+        "3": 1236
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3235,
+      "nonterminal_state_count": 1571,
+      "oracle_seconds": 0.10701950005022809,
+      "projected_scoring_hours": 0.3710789871504157,
+      "source_row_index": 263
+    },
+    {
+      "canonical_hash": "9c7734ce12edf9a20a83b3721b146f58",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 282,
+        "3": 1108
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2903,
+      "nonterminal_state_count": 1432,
+      "oracle_seconds": 0.09937629097839817,
+      "projected_scoring_hours": 0.3382464096749811,
+      "source_row_index": 222
+    },
+    {
+      "canonical_hash": "9e76498c88b02fb3a64c354a901b7523",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 283,
+        "3": 1040
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2232,
+      "nonterminal_state_count": 1364,
+      "oracle_seconds": 0.09688783303136006,
+      "projected_scoring_hours": 0.32218442932728647,
+      "source_row_index": 312
+    },
+    {
+      "canonical_hash": "9f476e8041ccedb43523370045a432e9",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 13,
+        "2": 87,
+        "3": 274
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 650,
+      "nonterminal_state_count": 384,
+      "oracle_seconds": 0.025517874979414046,
+      "projected_scoring_hours": 0.09070294784580499,
+      "source_row_index": 273
+    },
+    {
+      "canonical_hash": "a617d23f3657cfdab823f4d7b64ebfbf",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 187,
+        "3": 529
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1176,
+      "nonterminal_state_count": 752,
+      "oracle_seconds": 0.05800641601672396,
+      "projected_scoring_hours": 0.17762660619803478,
+      "source_row_index": 290
+    },
+    {
+      "canonical_hash": "a6245722533922bf9b77245548603215",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 109,
+        "3": 267
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 577,
+      "nonterminal_state_count": 405,
+      "oracle_seconds": 0.030579375044908375,
+      "projected_scoring_hours": 0.09566326530612246,
+      "source_row_index": 168
+    },
+    {
+      "canonical_hash": "a7b038e917fc05980b4577068f7fcf07",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 136,
+        "3": 481
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1232,
+      "nonterminal_state_count": 637,
+      "oracle_seconds": 0.04439720796654001,
+      "projected_scoring_hours": 0.15046296296296297,
+      "source_row_index": 192
+    },
+    {
+      "canonical_hash": "ab46ce611ea1dc15ab22087d0a27a689",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 169,
+        "3": 671
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1818,
+      "nonterminal_state_count": 868,
+      "oracle_seconds": 0.05854600004386157,
+      "projected_scoring_hours": 0.20502645502645503,
+      "source_row_index": 322
+    },
+    {
+      "canonical_hash": "abb7afa1369f5f92f0bc6a50f98a0ae6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 13,
+        "2": 99,
+        "3": 382
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1074,
+      "nonterminal_state_count": 495,
+      "oracle_seconds": 0.031770916015375406,
+      "projected_scoring_hours": 0.116921768707483,
+      "source_row_index": 264
+    },
+    {
+      "canonical_hash": "ac8d2ff713add7926f6f988a5ead8197",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 169,
+        "3": 672
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1763,
+      "nonterminal_state_count": 862,
+      "oracle_seconds": 0.05713333300082013,
+      "projected_scoring_hours": 0.20360922146636432,
+      "source_row_index": 296
+    },
+    {
+      "canonical_hash": "af273cddd8749500db7354058a2846a1",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 169,
+        "3": 668
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1718,
+      "nonterminal_state_count": 861,
+      "oracle_seconds": 0.05716516694519669,
+      "projected_scoring_hours": 0.20337301587301587,
+      "source_row_index": 301
+    },
+    {
+      "canonical_hash": "b0760875c2061a3a3d7bdbd93830efbc",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 168,
+        "3": 640
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1618,
+      "nonterminal_state_count": 829,
+      "oracle_seconds": 0.05595495901070535,
+      "projected_scoring_hours": 0.19581443688586547,
+      "source_row_index": 267
+    },
+    {
+      "canonical_hash": "b1dd8258e06a4be72cca62c1dea1475a",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 283,
+        "3": 1086
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2536,
+      "nonterminal_state_count": 1401,
+      "oracle_seconds": 0.09619620902230963,
+      "projected_scoring_hours": 0.3309240362811791,
+      "source_row_index": 314
+    },
+    {
+      "canonical_hash": "b2a16fd1f589ac18423fbc9435978617",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 170,
+        "3": 678
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1817,
+      "nonterminal_state_count": 876,
+      "oracle_seconds": 0.05785266699967906,
+      "projected_scoring_hours": 0.20691609977324263,
+      "source_row_index": 278
+    },
+    {
+      "canonical_hash": "b3a3d53756bb76888775cf069fbbae32",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 293,
+        "3": 1146
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2860,
+      "nonterminal_state_count": 1471,
+      "oracle_seconds": 0.10229583299951628,
+      "projected_scoring_hours": 0.3474584278155707,
+      "source_row_index": 302
+    },
+    {
+      "canonical_hash": "b5437c8e5aedc944205796c0d2b13def",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 278,
+        "3": 981
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2075,
+      "nonterminal_state_count": 1293,
+      "oracle_seconds": 0.09044637501938269,
+      "projected_scoring_hours": 0.30541383219954654,
+      "source_row_index": 249
+    },
+    {
+      "canonical_hash": "b57f26a9de05ac2a408d38c20ab975ef",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 171,
+        "3": 691
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1900,
+      "nonterminal_state_count": 883,
+      "oracle_seconds": 0.05871966702397913,
+      "projected_scoring_hours": 0.20856953892668179,
+      "source_row_index": 250
+    },
+    {
+      "canonical_hash": "b615db5985bf3ccdcc14bc652cb8b3b9",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 245,
+        "3": 925
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2377,
+      "nonterminal_state_count": 1199,
+      "oracle_seconds": 0.08497537497896701,
+      "projected_scoring_hours": 0.2832105064247921,
+      "source_row_index": 266
+    },
+    {
+      "canonical_hash": "b6a6be821a5dd1a8c6f245633d7be7a4",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 226,
+        "3": 808
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1934,
+      "nonterminal_state_count": 1065,
+      "oracle_seconds": 0.07671658304752782,
+      "projected_scoring_hours": 0.25155895691609975,
+      "source_row_index": 198
+    },
+    {
+      "canonical_hash": "b84fbabf276b4ece046de74981fd1257",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 226,
+        "3": 816
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2110,
+      "nonterminal_state_count": 1071,
+      "oracle_seconds": 0.0762992919771932,
+      "projected_scoring_hours": 0.2529761904761905,
+      "source_row_index": 191
+    },
+    {
+      "canonical_hash": "b9fe8e99dccc175d0871f3ba279ed7af",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 296,
+        "3": 1178
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2932,
+      "nonterminal_state_count": 1505,
+      "oracle_seconds": 0.11027666600421071,
+      "projected_scoring_hours": 0.355489417989418,
+      "source_row_index": 298
+    },
+    {
+      "canonical_hash": "ba97dd05366f83554f7cd53f1d493f42",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 243,
+        "3": 882
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2248,
+      "nonterminal_state_count": 1154,
+      "oracle_seconds": 0.08380983298411593,
+      "projected_scoring_hours": 0.2725812547241119,
+      "source_row_index": 233
+    },
+    {
+      "canonical_hash": "bb01a6e339b7cbf8e9deac54b99b6ae0",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 270,
+        "3": 946
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2080,
+      "nonterminal_state_count": 1248,
+      "oracle_seconds": 0.08859208296053112,
+      "projected_scoring_hours": 0.2947845804988662,
+      "source_row_index": 243
+    },
+    {
+      "canonical_hash": "bbb03a5439e0e2d13091db6c8c09c1be",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 170,
+        "3": 683
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1818,
+      "nonterminal_state_count": 874,
+      "oracle_seconds": 0.05794041702756658,
+      "projected_scoring_hours": 0.20644368858654574,
+      "source_row_index": 197
+    },
+    {
+      "canonical_hash": "bd2f9babd17e3acde7bce934e888d4bd",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 261,
+        "3": 900
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2093,
+      "nonterminal_state_count": 1192,
+      "oracle_seconds": 0.0849432090180926,
+      "projected_scoring_hours": 0.281557067271353,
+      "source_row_index": 174
+    },
+    {
+      "canonical_hash": "bdf847989a7e05d6273f64ffce0bf610",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 281,
+        "3": 1108
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2911,
+      "nonterminal_state_count": 1421,
+      "oracle_seconds": 0.10018225002568215,
+      "projected_scoring_hours": 0.33564814814814814,
+      "source_row_index": 313
+    },
+    {
+      "canonical_hash": "c04d37ec152bbdde83444d45ef19fbb5",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 171,
+        "3": 673
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1760,
+      "nonterminal_state_count": 868,
+      "oracle_seconds": 0.05755691695958376,
+      "projected_scoring_hours": 0.20502645502645503,
+      "source_row_index": 271
+    },
+    {
+      "canonical_hash": "c271bb500d767661d545cd1852adc6df",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 149,
+        "3": 533
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1324,
+      "nonterminal_state_count": 704,
+      "oracle_seconds": 0.04780033300630748,
+      "projected_scoring_hours": 0.16628873771730915,
+      "source_row_index": 184
+    },
+    {
+      "canonical_hash": "c5e8fb6847b25b90dde81eaff7668354",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 241,
+        "3": 808
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1680,
+      "nonterminal_state_count": 1081,
+      "oracle_seconds": 0.07751399994594976,
+      "projected_scoring_hours": 0.255338246409675,
+      "source_row_index": 177
+    },
+    {
+      "canonical_hash": "c64ba54bffe5562b8da17a99c65dffe1",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 266,
+        "3": 769
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1556,
+      "nonterminal_state_count": 1079,
+      "oracle_seconds": 0.08047387498663738,
+      "projected_scoring_hours": 0.25486583522297807,
+      "source_row_index": 331
+    },
+    {
+      "canonical_hash": "c95f29d42d5b45e7dd8a49cd1bda205c",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 171,
+        "3": 693
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1843,
+      "nonterminal_state_count": 885,
+      "oracle_seconds": 0.058249833004083484,
+      "projected_scoring_hours": 0.20904195011337867,
+      "source_row_index": 270
+    },
+    {
+      "canonical_hash": "cadfd7f66bfeba3ccf00ca5df61d4f17",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 170,
+        "3": 684
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1863,
+      "nonterminal_state_count": 875,
+      "oracle_seconds": 0.06034904101397842,
+      "projected_scoring_hours": 0.20667989417989419,
+      "source_row_index": 186
+    },
+    {
+      "canonical_hash": "ccb111ba122790f76fb675ec14d0db95",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 138,
+        "3": 509
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1357,
+      "nonterminal_state_count": 666,
+      "oracle_seconds": 0.04593525000382215,
+      "projected_scoring_hours": 0.15731292517006804,
+      "source_row_index": 189
+    },
+    {
+      "canonical_hash": "ccbd25d9e2f13043752902209349a45f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 120,
+        "3": 378
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 838,
+      "nonterminal_state_count": 520,
+      "oracle_seconds": 0.03724162501748651,
+      "projected_scoring_hours": 0.12282690854119425,
+      "source_row_index": 284
+    },
+    {
+      "canonical_hash": "d09e6eea848fb4da332c8f417998732c",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 302,
+        "3": 1254
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3344,
+      "nonterminal_state_count": 1587,
+      "oracle_seconds": 0.11247741599800065,
+      "projected_scoring_hours": 0.37485827664399096,
+      "source_row_index": 204
+    },
+    {
+      "canonical_hash": "d1227c380272e772296788e4eeeaf080",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 300,
+        "3": 1205
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3172,
+      "nonterminal_state_count": 1536,
+      "oracle_seconds": 0.10669187497114763,
+      "projected_scoring_hours": 0.36281179138321995,
+      "source_row_index": 179
+    },
+    {
+      "canonical_hash": "d417e56899563bd05d6b3fcae86eb284",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 13,
+        "2": 98,
+        "3": 371
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 988,
+      "nonterminal_state_count": 483,
+      "oracle_seconds": 0.031213833019137383,
+      "projected_scoring_hours": 0.11408730158730158,
+      "source_row_index": 291
+    },
+    {
+      "canonical_hash": "d590e462e21fd4f20b5b5a02077c8c50",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 154,
+        "3": 580
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1489,
+      "nonterminal_state_count": 756,
+      "oracle_seconds": 0.05086804198799655,
+      "projected_scoring_hours": 0.17857142857142858,
+      "source_row_index": 241
+    },
+    {
+      "canonical_hash": "d61e873d29922a37dcd430c2a785256c",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 289,
+        "3": 1014
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2105,
+      "nonterminal_state_count": 1346,
+      "oracle_seconds": 0.09542358299950138,
+      "projected_scoring_hours": 0.3179327286470144,
+      "source_row_index": 333
+    },
+    {
+      "canonical_hash": "da67537eb3f2df5f4b804c447ad0f546",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 19,
+        "2": 134,
+        "3": 449
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 982,
+      "nonterminal_state_count": 603,
+      "oracle_seconds": 0.04320866602938622,
+      "projected_scoring_hours": 0.14243197278911565,
+      "source_row_index": 182
+    },
+    {
+      "canonical_hash": "dc84d41f47e2c25a83dec4fabc08fd92",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 153,
+        "3": 519
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1153,
+      "nonterminal_state_count": 696,
+      "oracle_seconds": 0.0473687500343658,
+      "projected_scoring_hours": 0.16439909297052155,
+      "source_row_index": 170
+    },
+    {
+      "canonical_hash": "de634135b144f93adbd9d8b47b395b08",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 11,
+        "2": 65,
+        "3": 193
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 503,
+      "nonterminal_state_count": 271,
+      "oracle_seconds": 0.0191041249781847,
+      "projected_scoring_hours": 0.06401171579743009,
+      "source_row_index": 208
+    },
+    {
+      "canonical_hash": "de6db95bdec15ca8f3ca7be161819e48",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 188,
+        "3": 414
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 868,
+      "nonterminal_state_count": 636,
+      "oracle_seconds": 0.05348825000692159,
+      "projected_scoring_hours": 0.15022675736961452,
+      "source_row_index": 171
+    },
+    {
+      "canonical_hash": "dfb62d78dfb9de9a18993e6be5c1d801",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 282,
+        "3": 1110
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2941,
+      "nonterminal_state_count": 1434,
+      "oracle_seconds": 0.10575158399296924,
+      "projected_scoring_hours": 0.338718820861678,
+      "source_row_index": 308
+    },
+    {
+      "canonical_hash": "e2b84406996481c7a71d988355f8798b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 234,
+        "3": 807
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2002,
+      "nonterminal_state_count": 1072,
+      "oracle_seconds": 0.07773308298783377,
+      "projected_scoring_hours": 0.25321239606953894,
+      "source_row_index": 293
+    },
+    {
+      "canonical_hash": "e6cf5afc1b694c61569f6db7bb651ef9",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 299,
+        "3": 1206
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3139,
+      "nonterminal_state_count": 1536,
+      "oracle_seconds": 0.10711787501350045,
+      "projected_scoring_hours": 0.36281179138321995,
+      "source_row_index": 248
+    },
+    {
+      "canonical_hash": "e6e0bb0e91d20544a8f170b348618b99",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 300,
+        "3": 1177
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2970,
+      "nonterminal_state_count": 1508,
+      "oracle_seconds": 0.1048694159835577,
+      "projected_scoring_hours": 0.3561980347694633,
+      "source_row_index": 246
+    },
+    {
+      "canonical_hash": "e9619d61248962da4997515859292c6b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 261,
+        "3": 849
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1736,
+      "nonterminal_state_count": 1148,
+      "oracle_seconds": 0.08615437499247491,
+      "projected_scoring_hours": 0.27116402116402116,
+      "source_row_index": 175
+    },
+    {
+      "canonical_hash": "e9c4a5ae9f4980b2698cb3e3048f2037",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 141,
+        "3": 473
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1100,
+      "nonterminal_state_count": 647,
+      "oracle_seconds": 0.04389037500368431,
+      "projected_scoring_hours": 0.15282501889644745,
+      "source_row_index": 227
+    },
+    {
+      "canonical_hash": "ec0d0915233d16eb1e095197ad9bdd83",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 221,
+        "3": 731
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1729,
+      "nonterminal_state_count": 981,
+      "oracle_seconds": 0.07224758301163092,
+      "projected_scoring_hours": 0.23171768707482995,
+      "source_row_index": 317
+    },
+    {
+      "canonical_hash": "ede8ea95080ac68dec6c2c410b8558e0",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 17,
+        "2": 109,
+        "3": 326
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 849,
+      "nonterminal_state_count": 453,
+      "oracle_seconds": 0.03321437496924773,
+      "projected_scoring_hours": 0.10700113378684807,
+      "source_row_index": 234
+    },
+    {
+      "canonical_hash": "ede945f4f5dd315b3e5593934115a97a",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 304,
+        "3": 1236
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3128,
+      "nonterminal_state_count": 1574,
+      "oracle_seconds": 0.10714549996191636,
+      "projected_scoring_hours": 0.3717876039304611,
+      "source_row_index": 214
+    },
+    {
+      "canonical_hash": "ee42c97145bd79b9e198da2d512b6963",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 294,
+        "3": 1100
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2580,
+      "nonterminal_state_count": 1426,
+      "oracle_seconds": 0.10004991700407118,
+      "projected_scoring_hours": 0.33682917611489044,
+      "source_row_index": 282
+    },
+    {
+      "canonical_hash": "f035b721e35a6d048f459dd29a97e20e",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 10,
+        "2": 56,
+        "3": 197
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 511,
+      "nonterminal_state_count": 264,
+      "oracle_seconds": 0.01905212498968467,
+      "projected_scoring_hours": 0.06235827664399093,
+      "source_row_index": 327
+    },
+    {
+      "canonical_hash": "f0a26602627ca9cab0b45b11e4e8b35e",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 165,
+        "3": 547
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1179,
+      "nonterminal_state_count": 734,
+      "oracle_seconds": 0.05249158397782594,
+      "projected_scoring_hours": 0.17337490551776266,
+      "source_row_index": 265
+    },
+    {
+      "canonical_hash": "f2a5f441d767eee6fd6aa866dc4b1ef2",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 299,
+        "3": 1202
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3053,
+      "nonterminal_state_count": 1539,
+      "oracle_seconds": 0.10722820897353813,
+      "projected_scoring_hours": 0.3635204081632653,
+      "source_row_index": 299
+    },
+    {
+      "canonical_hash": "f34ba9cf32c72b13f86068e56ed40aaa",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 19,
+        "2": 138,
+        "3": 476
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1114,
+      "nonterminal_state_count": 637,
+      "oracle_seconds": 0.04341516696149483,
+      "projected_scoring_hours": 0.15046296296296297,
+      "source_row_index": 288
+    },
+    {
+      "canonical_hash": "f516ac723eceba0790fb1dafe6727f4e",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 299,
+        "3": 1207
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 3162,
+      "nonterminal_state_count": 1548,
+      "oracle_seconds": 0.10550970799522474,
+      "projected_scoring_hours": 0.3656462585034013,
+      "source_row_index": 228
+    },
+    {
+      "canonical_hash": "f5abb99d8e5e8b3e77e493b135bbc44f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 225,
+        "3": 791
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1922,
+      "nonterminal_state_count": 1057,
+      "oracle_seconds": 0.08220833301311359,
+      "projected_scoring_hours": 0.24966931216931218,
+      "source_row_index": 328
+    },
+    {
+      "canonical_hash": "f5cbc42493f0016688ff03f11487b112",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 229,
+        "3": 847
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2247,
+      "nonterminal_state_count": 1107,
+      "oracle_seconds": 0.08023424999555573,
+      "projected_scoring_hours": 0.2614795918367347,
+      "source_row_index": 218
+    },
+    {
+      "canonical_hash": "f9d52b8f62cdbad3576434154d3549bc",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 170,
+        "3": 682
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 1775,
+      "nonterminal_state_count": 873,
+      "oracle_seconds": 0.05830691603478044,
+      "projected_scoring_hours": 0.2062074829931973,
+      "source_row_index": 261
+    },
+    {
+      "canonical_hash": "f9fa636e4d1ba00dd6c3d556747a3c18",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 11,
+        "2": 70,
+        "3": 276
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 770,
+      "nonterminal_state_count": 358,
+      "oracle_seconds": 0.022933209023904055,
+      "projected_scoring_hours": 0.08456160241874527,
+      "source_row_index": 244
+    },
+    {
+      "canonical_hash": "fa429db234e5c834d37b78c7d0fe342d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 30,
+        "2": 288,
+        "3": 1062
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2465,
+      "nonterminal_state_count": 1384,
+      "oracle_seconds": 0.09721695905318484,
+      "projected_scoring_hours": 0.3269085411942555,
+      "source_row_index": 213
+    },
+    {
+      "canonical_hash": "fa607740d7fc2f2e49eb30db7cab49dc",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 11,
+        "2": 70,
+        "3": 272
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 718,
+      "nonterminal_state_count": 354,
+      "oracle_seconds": 0.02398474997607991,
+      "projected_scoring_hours": 0.08361678004535147,
+      "source_row_index": 225
+    },
+    {
+      "canonical_hash": "fcfe2e97b1d74a6446df941296283eca",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 203,
+        "3": 467
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 955,
+      "nonterminal_state_count": 704,
+      "oracle_seconds": 0.05692045803880319,
+      "projected_scoring_hours": 0.16628873771730915,
+      "source_row_index": 260
+    },
+    {
+      "canonical_hash": "feb8a13f4ed042be3113f3470ea70f8f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 27,
+        "2": 245,
+        "3": 922
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 5,
+      "node_count": 2324,
+      "nonterminal_state_count": 1196,
+      "oracle_seconds": 0.08490470796823502,
+      "projected_scoring_hours": 0.28250188964474676,
+      "source_row_index": 247
+    },
+    {
+      "canonical_hash": "0104729a42720a4547dec278b7674d5c",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 587,
+        "3": 3991,
+        "4": 12926
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 30772,
+      "nonterminal_state_count": 17548,
+      "oracle_seconds": 1.5771857079816982,
+      "projected_scoring_hours": 4.144935752078609,
+      "source_row_index": 371
+    },
+    {
+      "canonical_hash": "0209edc13899853d5fa389765cf5ab03",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 359,
+        "3": 2295,
+        "4": 6995
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 15643,
+      "nonterminal_state_count": 9690,
+      "oracle_seconds": 0.8416950420360081,
+      "projected_scoring_hours": 2.2888321995464853,
+      "source_row_index": 406
+    },
+    {
+      "canonical_hash": "02673b9283eb984de25bbc50bb17b846",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 191,
+        "3": 1141,
+        "4": 3534
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 8465,
+      "nonterminal_state_count": 4894,
+      "oracle_seconds": 0.3983051250106655,
+      "projected_scoring_hours": 1.1559901738473168,
+      "source_row_index": 419
+    },
+    {
+      "canonical_hash": "028dd6e424f4ba087877ae849dc847bb",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 257,
+        "3": 1697,
+        "4": 5865
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 15187,
+      "nonterminal_state_count": 7856,
+      "oracle_seconds": 0.623713165987283,
+      "projected_scoring_hours": 1.855631141345427,
+      "source_row_index": 417
+    },
+    {
+      "canonical_hash": "044aae5fa21a69b802571ca811842144",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 31,
+        "2": 393,
+        "3": 2549,
+        "4": 7602
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 16685,
+      "nonterminal_state_count": 10582,
+      "oracle_seconds": 0.9255550000234507,
+      "projected_scoring_hours": 2.4995275888133035,
+      "source_row_index": 432
+    },
+    {
+      "canonical_hash": "04a3bcaf0400cd58a1157441c877a6e8",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 699,
+        "3": 4733,
+        "4": 12096
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 23869,
+      "nonterminal_state_count": 17589,
+      "oracle_seconds": 1.6787717919796705,
+      "projected_scoring_hours": 4.154620181405895,
+      "source_row_index": 492
+    },
+    {
+      "canonical_hash": "0919cee7185a0f53890bf23d2368237a",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 434,
+        "3": 3068,
+        "4": 10317
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 24979,
+      "nonterminal_state_count": 13857,
+      "oracle_seconds": 1.1796544170356356,
+      "projected_scoring_hours": 3.2731009070294785,
+      "source_row_index": 448
+    },
+    {
+      "canonical_hash": "0f0f6476d6887d3aba1386d261e8b485",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 608,
+        "3": 4141,
+        "4": 12161
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 26203,
+      "nonterminal_state_count": 16963,
+      "oracle_seconds": 1.5819157079677097,
+      "projected_scoring_hours": 4.006755479969766,
+      "source_row_index": 493
+    },
+    {
+      "canonical_hash": "0fa9a306e4692e52e4fb62b3e5cf1e34",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 559,
+        "3": 3572,
+        "4": 10902
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 25191,
+      "nonterminal_state_count": 15078,
+      "oracle_seconds": 1.349807291990146,
+      "projected_scoring_hours": 3.5615079365079367,
+      "source_row_index": 367
+    },
+    {
+      "canonical_hash": "111f0f3d201e3f4b58ec68506e4e4d05",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 191,
+        "3": 1167,
+        "4": 3689
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 8512,
+      "nonterminal_state_count": 5078,
+      "oracle_seconds": 0.40754458401352167,
+      "projected_scoring_hours": 1.1994520030234317,
+      "source_row_index": 466
+    },
+    {
+      "canonical_hash": "12b13a79adf367ffe5d72fe22d562446",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 614,
+        "3": 4252,
+        "4": 13542
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 31593,
+      "nonterminal_state_count": 18458,
+      "oracle_seconds": 1.6209210839588195,
+      "projected_scoring_hours": 4.359882842025699,
+      "source_row_index": 352
+    },
+    {
+      "canonical_hash": "131e913c5c364f9e8125659997361997",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 306,
+        "3": 1520,
+        "4": 2809
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 5919,
+      "nonterminal_state_count": 4689,
+      "oracle_seconds": 0.4889107499620877,
+      "projected_scoring_hours": 1.1075680272108843,
+      "source_row_index": 480
+    },
+    {
+      "canonical_hash": "13e6a409a13644ee15916c28403b88ca",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 21,
+        "2": 234,
+        "3": 1445,
+        "4": 3944
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 8260,
+      "nonterminal_state_count": 5660,
+      "oracle_seconds": 0.48092029098188505,
+      "projected_scoring_hours": 1.3369236583522297,
+      "source_row_index": 378
+    },
+    {
+      "canonical_hash": "1640dbfd8129bf03de66d0472d06e810",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 711,
+        "3": 5087,
+        "4": 15526
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 33878,
+      "nonterminal_state_count": 21375,
+      "oracle_seconds": 1.9540952499955893,
+      "projected_scoring_hours": 5.04889455782313,
+      "source_row_index": 476
+    },
+    {
+      "canonical_hash": "16e40fe6441e25c76f69cf51d53283b7",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 430,
+        "3": 3006,
+        "4": 9917
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 23369,
+      "nonterminal_state_count": 13391,
+      "oracle_seconds": 1.1597929999697953,
+      "projected_scoring_hours": 3.1630291005291005,
+      "source_row_index": 425
+    },
+    {
+      "canonical_hash": "179fe28d39fd5235a6a71704b13ba8e6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 416,
+        "3": 2815,
+        "4": 9111
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 21984,
+      "nonterminal_state_count": 12382,
+      "oracle_seconds": 1.0550050829770043,
+      "projected_scoring_hours": 2.924697656840514,
+      "source_row_index": 484
+    },
+    {
+      "canonical_hash": "17cb3b1d804e9e4f4a3b7b25091be612",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 422,
+        "3": 2808,
+        "4": 8290
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 17303,
+      "nonterminal_state_count": 11563,
+      "oracle_seconds": 1.0079624589998275,
+      "projected_scoring_hours": 2.731245275888133,
+      "source_row_index": 491
+    },
+    {
+      "canonical_hash": "1c633f737dfb96f577243827d127d464",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 21,
+        "2": 227,
+        "3": 1375,
+        "4": 4103
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 9937,
+      "nonterminal_state_count": 5733,
+      "oracle_seconds": 0.48218941601226106,
+      "projected_scoring_hours": 1.3541666666666667,
+      "source_row_index": 438
+    },
+    {
+      "canonical_hash": "1e7990a55d0a04860d9dd3400ab15ec3",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 382,
+        "3": 2179,
+        "4": 4843
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 9891,
+      "nonterminal_state_count": 7462,
+      "oracle_seconds": 0.7320788339711726,
+      "projected_scoring_hours": 1.7625661375661377,
+      "source_row_index": 444
+    },
+    {
+      "canonical_hash": "1eede575ae6f84c96f327bf5a5fc604b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 403,
+        "3": 2642,
+        "4": 7691
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 15934,
+      "nonterminal_state_count": 10779,
+      "oracle_seconds": 0.939450667006895,
+      "projected_scoring_hours": 2.5460600907029476,
+      "source_row_index": 424
+    },
+    {
+      "canonical_hash": "1f0bdfd40c6d4be79bc9da0a95215d30",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 420,
+        "3": 2787,
+        "4": 8384
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 19061,
+      "nonterminal_state_count": 11636,
+      "oracle_seconds": 1.0145062920055352,
+      "projected_scoring_hours": 2.74848828420257,
+      "source_row_index": 350
+    },
+    {
+      "canonical_hash": "1fd75bec134b3258ee6125cb77542e60",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 434,
+        "3": 3080,
+        "4": 10333
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 24530,
+      "nonterminal_state_count": 13884,
+      "oracle_seconds": 1.1751120000262745,
+      "projected_scoring_hours": 3.2794784580498866,
+      "source_row_index": 395
+    },
+    {
+      "canonical_hash": "21e19350f2943caad2f9051a221bac76",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 433,
+        "3": 3043,
+        "4": 9893
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 22441,
+      "nonterminal_state_count": 13422,
+      "oracle_seconds": 1.1571035829838365,
+      "projected_scoring_hours": 3.170351473922903,
+      "source_row_index": 418
+    },
+    {
+      "canonical_hash": "23338138bdb2c70ebd992bcef1ab7c25",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 28,
+        "2": 326,
+        "3": 1960,
+        "4": 5555
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 12781,
+      "nonterminal_state_count": 7880,
+      "oracle_seconds": 0.698052000021562,
+      "projected_scoring_hours": 1.8613000755857898,
+      "source_row_index": 359
+    },
+    {
+      "canonical_hash": "23c169cfd0d2146b96b546178af2411a",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 211,
+        "3": 1291,
+        "4": 4211
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 11028,
+      "nonterminal_state_count": 5737,
+      "oracle_seconds": 0.47136462497292086,
+      "projected_scoring_hours": 1.3551114890400604,
+      "source_row_index": 461
+    },
+    {
+      "canonical_hash": "2517d9583b12796ce3986362d5bb3641",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 339,
+        "3": 2149,
+        "4": 6859
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 17194,
+      "nonterminal_state_count": 9378,
+      "oracle_seconds": 0.823671749967616,
+      "projected_scoring_hours": 2.2151360544217686,
+      "source_row_index": 430
+    },
+    {
+      "canonical_hash": "26c0137f5c19aad35b1a583b4469cfa0",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 184,
+        "3": 1057,
+        "4": 2929
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 6441,
+      "nonterminal_state_count": 4197,
+      "oracle_seconds": 0.35966304200701416,
+      "projected_scoring_hours": 0.9913548752834467,
+      "source_row_index": 399
+    },
+    {
+      "canonical_hash": "26cbe3e5a49bf51e802e3d888746aaae",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 13,
+        "2": 115,
+        "3": 660,
+        "4": 2230
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 6024,
+      "nonterminal_state_count": 3024,
+      "oracle_seconds": 0.23262629203964025,
+      "projected_scoring_hours": 0.7142857142857143,
+      "source_row_index": 415
+    },
+    {
+      "canonical_hash": "28960a35e6d9cd7e7475f2d0dba397a9",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 31,
+        "2": 409,
+        "3": 2840,
+        "4": 9542
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 23453,
+      "nonterminal_state_count": 12827,
+      "oracle_seconds": 1.0794467499945313,
+      "projected_scoring_hours": 3.0298091458805745,
+      "source_row_index": 464
+    },
+    {
+      "canonical_hash": "2a3d260a2fa2f9429e5df1d75cccdf1e",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 427,
+        "3": 2836,
+        "4": 8052
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 16485,
+      "nonterminal_state_count": 11372,
+      "oracle_seconds": 0.9957965419744141,
+      "projected_scoring_hours": 2.686130007558579,
+      "source_row_index": 473
+    },
+    {
+      "canonical_hash": "2bb5266ef5c85516673be137f273f804",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 28,
+        "2": 285,
+        "3": 1509,
+        "4": 4134
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 9648,
+      "nonterminal_state_count": 5957,
+      "oracle_seconds": 0.5474562080344185,
+      "projected_scoring_hours": 1.4070767195767198,
+      "source_row_index": 336
+    },
+    {
+      "canonical_hash": "2c184dafbcf977355a2d820a7e8e7e72",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 730,
+        "3": 5342,
+        "4": 17038
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 37915,
+      "nonterminal_state_count": 23166,
+      "oracle_seconds": 2.0685292499838397,
+      "projected_scoring_hours": 5.471938775510204,
+      "source_row_index": 422
+    },
+    {
+      "canonical_hash": "2ddb8bb7ef0d33e0a3a45b5d81200532",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 434,
+        "3": 3106,
+        "4": 10745
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 25768,
+      "nonterminal_state_count": 14322,
+      "oracle_seconds": 1.199118249991443,
+      "projected_scoring_hours": 3.3829365079365084,
+      "source_row_index": 442
+    },
+    {
+      "canonical_hash": "3020726c39ce7e4b07ed2e0c6e503ebc",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 399,
+        "3": 2559,
+        "4": 8082
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 18710,
+      "nonterminal_state_count": 11082,
+      "oracle_seconds": 0.9469920420087874,
+      "projected_scoring_hours": 2.6176303854875282,
+      "source_row_index": 423
+    },
+    {
+      "canonical_hash": "335f161d1b66060e4b465b9e275fe8c8",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 577,
+        "3": 3720,
+        "4": 10754
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 24315,
+      "nonterminal_state_count": 15094,
+      "oracle_seconds": 1.3982046670280397,
+      "projected_scoring_hours": 3.565287226001512,
+      "source_row_index": 485
+    },
+    {
+      "canonical_hash": "33f43d52fd6a0d25d51e250aa0311c3b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 28,
+        "2": 308,
+        "3": 1750,
+        "4": 4945
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 11564,
+      "nonterminal_state_count": 7036,
+      "oracle_seconds": 0.6233694999828003,
+      "projected_scoring_hours": 1.6619425547996978,
+      "source_row_index": 398
+    },
+    {
+      "canonical_hash": "34b452e25069eb0755432cff99dbb282",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 434,
+        "3": 3100,
+        "4": 10833
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 26174,
+      "nonterminal_state_count": 14402,
+      "oracle_seconds": 1.233091875037644,
+      "projected_scoring_hours": 3.401832955404384,
+      "source_row_index": 386
+    },
+    {
+      "canonical_hash": "34bf774b9be057730235eddb249887ce",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 560,
+        "3": 3467,
+        "4": 9330
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 19253,
+      "nonterminal_state_count": 13408,
+      "oracle_seconds": 1.2913050000206567,
+      "projected_scoring_hours": 3.1670445956160242,
+      "source_row_index": 373
+    },
+    {
+      "canonical_hash": "35b4a8cff4c4e96991e439603dde6a8e",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 193,
+        "3": 1206,
+        "4": 4103
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 10350,
+      "nonterminal_state_count": 5524,
+      "oracle_seconds": 0.43551566696260124,
+      "projected_scoring_hours": 1.3047996976568403,
+      "source_row_index": 404
+    },
+    {
+      "canonical_hash": "3a3fb4bab34c21345ea772cb70d88ade",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 414,
+        "3": 2801,
+        "4": 9243
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 21930,
+      "nonterminal_state_count": 12496,
+      "oracle_seconds": 1.0509336249670014,
+      "projected_scoring_hours": 2.951625094482237,
+      "source_row_index": 433
+    },
+    {
+      "canonical_hash": "3ed92057a7ca070cdd0acf071f6f5198",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 709,
+        "3": 5226,
+        "4": 17651
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 41726,
+      "nonterminal_state_count": 23638,
+      "oracle_seconds": 2.1041544170002453,
+      "projected_scoring_hours": 5.583427815570673,
+      "source_row_index": 489
+    },
+    {
+      "canonical_hash": "40539572fe007664b21366d206a04957",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 241,
+        "3": 1507,
+        "4": 4714
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 11328,
+      "nonterminal_state_count": 6488,
+      "oracle_seconds": 0.536174165958073,
+      "projected_scoring_hours": 1.5325018896447467,
+      "source_row_index": 414
+    },
+    {
+      "canonical_hash": "4110cd6369bb450549b23b0e52fd807f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 358,
+        "3": 2208,
+        "4": 6035
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 12536,
+      "nonterminal_state_count": 8642,
+      "oracle_seconds": 0.7747390840086155,
+      "projected_scoring_hours": 2.0412887377173092,
+      "source_row_index": 437
+    },
+    {
+      "canonical_hash": "411a7a232f9863c9e6d20784963615fe",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 614,
+        "3": 4224,
+        "4": 13087
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 30391,
+      "nonterminal_state_count": 17971,
+      "oracle_seconds": 1.6218423339887522,
+      "projected_scoring_hours": 4.244850718065004,
+      "source_row_index": 496
+    },
+    {
+      "canonical_hash": "41dcd6a111f2bd0c07ca0949488555b3",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 428,
+        "3": 2991,
+        "4": 10082
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 23992,
+      "nonterminal_state_count": 13536,
+      "oracle_seconds": 1.1437899579759687,
+      "projected_scoring_hours": 3.197278911564626,
+      "source_row_index": 341
+    },
+    {
+      "canonical_hash": "449d2d8af5dcf34a0a4158042e0cbecc",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 418,
+        "3": 2724,
+        "4": 7331
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 14982,
+      "nonterminal_state_count": 10526,
+      "oracle_seconds": 0.949428167019505,
+      "projected_scoring_hours": 2.48630007558579,
+      "source_row_index": 411
+    },
+    {
+      "canonical_hash": "459462348397fb120fa701f74337bae2",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 349,
+        "3": 2199,
+        "4": 6742
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 16294,
+      "nonterminal_state_count": 9325,
+      "oracle_seconds": 0.8056923749973066,
+      "projected_scoring_hours": 2.202617157974301,
+      "source_row_index": 368
+    },
+    {
+      "canonical_hash": "48e2b8cf9a6a53ac73190692d28cbbd0",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 144,
+        "3": 578,
+        "4": 1113
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 2710,
+      "nonterminal_state_count": 1854,
+      "oracle_seconds": 0.18684691697126254,
+      "projected_scoring_hours": 0.4379251700680272,
+      "source_row_index": 394
+    },
+    {
+      "canonical_hash": "4909a7d3340492082ea159846b4206dd",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 673,
+        "3": 4487,
+        "4": 12193
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 24464,
+      "nonterminal_state_count": 17428,
+      "oracle_seconds": 1.6311399579863064,
+      "projected_scoring_hours": 4.116591080876796,
+      "source_row_index": 483
+    },
+    {
+      "canonical_hash": "4fa0c19ae29bbf9961ee0d639077f061",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 323,
+        "3": 1888,
+        "4": 5429
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 12770,
+      "nonterminal_state_count": 7671,
+      "oracle_seconds": 0.6768204580293968,
+      "projected_scoring_hours": 1.8119331065759638,
+      "source_row_index": 468
+    },
+    {
+      "canonical_hash": "52192e7a0c2ed51cd5510532b34c45a9",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 695,
+        "3": 4945,
+        "4": 15354
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 33690,
+      "nonterminal_state_count": 21053,
+      "oracle_seconds": 1.8899832090246491,
+      "projected_scoring_hours": 4.972836356764929,
+      "source_row_index": 449
+    },
+    {
+      "canonical_hash": "5298f01b1fe24d3fcfdeccb17879be45",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 348,
+        "3": 2154,
+        "4": 6218
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 13854,
+      "nonterminal_state_count": 8762,
+      "oracle_seconds": 0.7753539580153301,
+      "projected_scoring_hours": 2.069633408919123,
+      "source_row_index": 416
+    },
+    {
+      "canonical_hash": "55e679d83d8d4d0b207a7a7e2658d0bf",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 731,
+        "3": 5423,
+        "4": 17682
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 41856,
+      "nonterminal_state_count": 23888,
+      "oracle_seconds": 2.111444542009849,
+      "projected_scoring_hours": 5.6424792139077855,
+      "source_row_index": 434
+    },
+    {
+      "canonical_hash": "56018d5e5742435f81ab454d89052af7",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 407,
+        "3": 2744,
+        "4": 9483
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 24294,
+      "nonterminal_state_count": 12676,
+      "oracle_seconds": 1.0500179170048796,
+      "projected_scoring_hours": 2.9941421012849583,
+      "source_row_index": 354
+    },
+    {
+      "canonical_hash": "56d658b7d5b693eb014c48f537a9c8a0",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 402,
+        "3": 2393,
+        "4": 5513
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 11169,
+      "nonterminal_state_count": 8365,
+      "oracle_seconds": 0.8010629159980454,
+      "projected_scoring_hours": 1.9758597883597884,
+      "source_row_index": 451
+    },
+    {
+      "canonical_hash": "572f970c9bd6bc630da5f40b70d2d725",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 406,
+        "3": 2609,
+        "4": 6673
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 13570,
+      "nonterminal_state_count": 9743,
+      "oracle_seconds": 0.9042967080022208,
+      "projected_scoring_hours": 2.3013510959939536,
+      "source_row_index": 390
+    },
+    {
+      "canonical_hash": "59a1b7b4c2250f807c7bc11d8017c996",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 428,
+        "3": 2943,
+        "4": 9689
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 22944,
+      "nonterminal_state_count": 13123,
+      "oracle_seconds": 1.1286907910252921,
+      "projected_scoring_hours": 3.0997260015117156,
+      "source_row_index": 472
+    },
+    {
+      "canonical_hash": "5a1e0d1cab0b521c4274b41d365813a2",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 414,
+        "3": 2881,
+        "4": 9799
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 24249,
+      "nonterminal_state_count": 13133,
+      "oracle_seconds": 1.0932188750011846,
+      "projected_scoring_hours": 3.1020880574452003,
+      "source_row_index": 348
+    },
+    {
+      "canonical_hash": "5c258b434aae2d6530a2535f56e9bf38",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 31,
+        "2": 366,
+        "3": 1839,
+        "4": 3168
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 6745,
+      "nonterminal_state_count": 5432,
+      "oracle_seconds": 0.5702194170444272,
+      "projected_scoring_hours": 1.283068783068783,
+      "source_row_index": 364
+    },
+    {
+      "canonical_hash": "5c3e438c5781b0c4ab478fe3f8ad90be",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 422,
+        "3": 2904,
+        "4": 9760
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 23396,
+      "nonterminal_state_count": 13126,
+      "oracle_seconds": 1.11117887502769,
+      "projected_scoring_hours": 3.1004346182917613,
+      "source_row_index": 403
+    },
+    {
+      "canonical_hash": "5c88019b817f8189ee1ce28337af6d44",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 675,
+        "3": 4333,
+        "4": 11037
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 22195,
+      "nonterminal_state_count": 16102,
+      "oracle_seconds": 1.5456717079505324,
+      "projected_scoring_hours": 3.8033824640967495,
+      "source_row_index": 498
+    },
+    {
+      "canonical_hash": "5fc97a46c168f23c6f92b110b4d9c93f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 206,
+        "3": 1222,
+        "4": 3652
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 8691,
+      "nonterminal_state_count": 5106,
+      "oracle_seconds": 0.4339976250194013,
+      "projected_scoring_hours": 1.2060657596371882,
+      "source_row_index": 462
+    },
+    {
+      "canonical_hash": "60342dbabcf968419d5e1bedd0df829e",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 679,
+        "3": 4524,
+        "4": 11654
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 23427,
+      "nonterminal_state_count": 16934,
+      "oracle_seconds": 1.5715302909957245,
+      "projected_scoring_hours": 3.999905517762661,
+      "source_row_index": 343
+    },
+    {
+      "canonical_hash": "62ac6739a725e91589f39a9ef40650fd",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 188,
+        "3": 1122,
+        "4": 3526
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 7992,
+      "nonterminal_state_count": 4857,
+      "oracle_seconds": 0.38523358304519206,
+      "projected_scoring_hours": 1.147250566893424,
+      "source_row_index": 353
+    },
+    {
+      "canonical_hash": "66be662f1aa32e964d3b4d1420cf5fc1",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 192,
+        "3": 1186,
+        "4": 3947
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 9629,
+      "nonterminal_state_count": 5346,
+      "oracle_seconds": 0.4440362080349587,
+      "projected_scoring_hours": 1.2627551020408163,
+      "source_row_index": 401
+    },
+    {
+      "canonical_hash": "6790a45162255da6fcedcc8663d77492",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 359,
+        "3": 2374,
+        "4": 7867
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 20232,
+      "nonterminal_state_count": 10633,
+      "oracle_seconds": 0.8851497919531539,
+      "projected_scoring_hours": 2.511574074074074,
+      "source_row_index": 355
+    },
+    {
+      "canonical_hash": "67aeb8fd168907493721f540f4d7f97f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 401,
+        "3": 2718,
+        "4": 8907
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 21765,
+      "nonterminal_state_count": 12065,
+      "oracle_seconds": 1.0225773749989457,
+      "projected_scoring_hours": 2.8498204837490553,
+      "source_row_index": 471
+    },
+    {
+      "canonical_hash": "692ed2e00cca870954e4002e6076bacb",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 28,
+        "2": 307,
+        "3": 1733,
+        "4": 4981
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 12180,
+      "nonterminal_state_count": 7057,
+      "oracle_seconds": 0.6178197500412352,
+      "projected_scoring_hours": 1.6669028722600152,
+      "source_row_index": 358
+    },
+    {
+      "canonical_hash": "6b38f11c8e189d87c234deb6fe9929cf",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 372,
+        "3": 2086,
+        "4": 4696
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 9986,
+      "nonterminal_state_count": 7206,
+      "oracle_seconds": 0.692801375000272,
+      "projected_scoring_hours": 1.7020975056689345,
+      "source_row_index": 428
+    },
+    {
+      "canonical_hash": "6dcfbb472e80be8375629c3cd7199a77",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 237,
+        "3": 1419,
+        "4": 3956
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 8476,
+      "nonterminal_state_count": 5656,
+      "oracle_seconds": 0.47786241699941456,
+      "projected_scoring_hours": 1.3359788359788358,
+      "source_row_index": 465
+    },
+    {
+      "canonical_hash": "6ea124f8d18de8c9bce8d688e5136052",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 736,
+        "3": 5505,
+        "4": 18154
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 40486,
+      "nonterminal_state_count": 24446,
+      "oracle_seconds": 2.132917749986518,
+      "projected_scoring_hours": 5.77428193499622,
+      "source_row_index": 497
+    },
+    {
+      "canonical_hash": "6f427fe10f7309bd96ea79c7bc3ad13f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 422,
+        "3": 2900,
+        "4": 9552
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 22787,
+      "nonterminal_state_count": 12908,
+      "oracle_seconds": 1.0698315000045113,
+      "projected_scoring_hours": 3.048941798941799,
+      "source_row_index": 334
+    },
+    {
+      "canonical_hash": "6faced0e36c5063135c74679cc021603",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 615,
+        "3": 4312,
+        "4": 13922
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 33914,
+      "nonterminal_state_count": 18896,
+      "oracle_seconds": 1.7184248749981634,
+      "projected_scoring_hours": 4.4633408919123205,
+      "source_row_index": 453
+    },
+    {
+      "canonical_hash": "71a5c2459d8f7aa574a1f20ccb8ac444",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 407,
+        "3": 2669,
+        "4": 7815
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 16508,
+      "nonterminal_state_count": 10946,
+      "oracle_seconds": 1.0018694160389714,
+      "projected_scoring_hours": 2.5855064247921393,
+      "source_row_index": 389
+    },
+    {
+      "canonical_hash": "74987655bf5779b4e5bbab6208d2e5df",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 19,
+        "2": 180,
+        "3": 969,
+        "4": 2768
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 6622,
+      "nonterminal_state_count": 3940,
+      "oracle_seconds": 0.34153662499738857,
+      "projected_scoring_hours": 0.9306500377928949,
+      "source_row_index": 405
+    },
+    {
+      "canonical_hash": "77287a7ab639353c9ebb86c98e205cf0",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 179,
+        "3": 885,
+        "4": 1929
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 4096,
+      "nonterminal_state_count": 3029,
+      "oracle_seconds": 0.285099083033856,
+      "projected_scoring_hours": 0.7154667422524565,
+      "source_row_index": 474
+    },
+    {
+      "canonical_hash": "786548acd83929a0e7857af612dd1a58",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 40,
+        "2": 535,
+        "3": 3440,
+        "4": 10775
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 25622,
+      "nonterminal_state_count": 14815,
+      "oracle_seconds": 1.3456645419937558,
+      "projected_scoring_hours": 3.499385865457294,
+      "source_row_index": 482
+    },
+    {
+      "canonical_hash": "788a2a6b8d96bae19430e3afc422b142",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 733,
+        "3": 5401,
+        "4": 17055
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 37420,
+      "nonterminal_state_count": 23244,
+      "oracle_seconds": 2.0524308750173077,
+      "projected_scoring_hours": 5.490362811791383,
+      "source_row_index": 393
+    },
+    {
+      "canonical_hash": "78d3077811a8b363788b6900250749e0",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 704,
+        "3": 4945,
+        "4": 14408
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 30368,
+      "nonterminal_state_count": 20125,
+      "oracle_seconds": 1.792240959010087,
+      "projected_scoring_hours": 4.753637566137566,
+      "source_row_index": 356
+    },
+    {
+      "canonical_hash": "7ab66cdba25c06f1ca8070d488085942",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 19,
+        "2": 172,
+        "3": 855,
+        "4": 1874
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 3961,
+      "nonterminal_state_count": 2931,
+      "oracle_seconds": 0.2756183330202475,
+      "projected_scoring_hours": 0.6923185941043084,
+      "source_row_index": 488
+    },
+    {
+      "canonical_hash": "7b54404a5316dbcbc15a0989d126a224",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 702,
+        "3": 5019,
+        "4": 15387
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 33644,
+      "nonterminal_state_count": 21174,
+      "oracle_seconds": 1.9340880420058966,
+      "projected_scoring_hours": 5.001417233560091,
+      "source_row_index": 460
+    },
+    {
+      "canonical_hash": "7e4b20b99bfca7dc1aa7ab872f1235f7",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 710,
+        "3": 5115,
+        "4": 15461
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 32914,
+      "nonterminal_state_count": 21359,
+      "oracle_seconds": 1.933861541969236,
+      "projected_scoring_hours": 5.045115268329554,
+      "source_row_index": 452
+    },
+    {
+      "canonical_hash": "7e63537bc2fffd358b7226b2d78987a9",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 320,
+        "3": 1707,
+        "4": 3347
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 7016,
+      "nonterminal_state_count": 5430,
+      "oracle_seconds": 0.5738739999942482,
+      "projected_scoring_hours": 1.2825963718820863,
+      "source_row_index": 375
+    },
+    {
+      "canonical_hash": "7ec15cb779e089d18e53e21edbc58de6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 256,
+        "3": 1674,
+        "4": 5633
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 14062,
+      "nonterminal_state_count": 7593,
+      "oracle_seconds": 0.6133041250286624,
+      "projected_scoring_hours": 1.7935090702947847,
+      "source_row_index": 439
+    },
+    {
+      "canonical_hash": "842e5cf527e73fecded23a561206944b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 383,
+        "3": 2395,
+        "4": 7042
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 16443,
+      "nonterminal_state_count": 9878,
+      "oracle_seconds": 0.8587576659629121,
+      "projected_scoring_hours": 2.3332388510959943,
+      "source_row_index": 456
+    },
+    {
+      "canonical_hash": "84930d638b9b6dbc0d8f785b50934e01",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 431,
+        "3": 2917,
+        "4": 9272
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 20683,
+      "nonterminal_state_count": 12671,
+      "oracle_seconds": 1.0754540829802863,
+      "projected_scoring_hours": 2.992961073318216,
+      "source_row_index": 467
+    },
+    {
+      "canonical_hash": "84ada06ad8c9bfa5c2e5fdb122952606",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 410,
+        "3": 2806,
+        "4": 9397
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 22985,
+      "nonterminal_state_count": 12672,
+      "oracle_seconds": 1.06590037496062,
+      "projected_scoring_hours": 2.993197278911565,
+      "source_row_index": 487
+    },
+    {
+      "canonical_hash": "85ffed69a93ab00b109371ca0ea734cc",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 28,
+        "2": 307,
+        "3": 1735,
+        "4": 4989
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 12192,
+      "nonterminal_state_count": 7067,
+      "oracle_seconds": 0.6417695839772932,
+      "projected_scoring_hours": 1.6692649281934997,
+      "source_row_index": 385
+    },
+    {
+      "canonical_hash": "874da9f92f2c701c7d14bedc15376b9b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 13,
+        "2": 115,
+        "3": 639,
+        "4": 1782
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 3962,
+      "nonterminal_state_count": 2561,
+      "oracle_seconds": 0.20651512499898672,
+      "projected_scoring_hours": 0.6049225245653816,
+      "source_row_index": 412
+    },
+    {
+      "canonical_hash": "897fe20d1adc0b6a0371cb8e4ba91dae",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 434,
+        "3": 3075,
+        "4": 10387
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 25274,
+      "nonterminal_state_count": 13931,
+      "oracle_seconds": 1.214534791011829,
+      "projected_scoring_hours": 3.2905801209372636,
+      "source_row_index": 377
+    },
+    {
+      "canonical_hash": "89b35840b89bee80892af3d5575788af",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 425,
+        "3": 2917,
+        "4": 8892
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 19227,
+      "nonterminal_state_count": 12285,
+      "oracle_seconds": 1.0667328750132583,
+      "projected_scoring_hours": 2.9017857142857144,
+      "source_row_index": 441
+    },
+    {
+      "canonical_hash": "8a5acb5501440b7d47f46b829a094423",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 165,
+        "3": 809,
+        "4": 1824
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 3895,
+      "nonterminal_state_count": 2835,
+      "oracle_seconds": 0.251629333011806,
+      "projected_scoring_hours": 0.6696428571428572,
+      "source_row_index": 426
+    },
+    {
+      "canonical_hash": "8bdd00d80f42ebe8e0858c328cce258d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 728,
+        "3": 5372,
+        "4": 16912
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 36294,
+      "nonterminal_state_count": 23061,
+      "oracle_seconds": 2.1330570409772918,
+      "projected_scoring_hours": 5.447137188208617,
+      "source_row_index": 387
+    },
+    {
+      "canonical_hash": "8be89f6491d32b8489c7ad002e174521",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 407,
+        "3": 2718,
+        "4": 8312
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 18114,
+      "nonterminal_state_count": 11485,
+      "oracle_seconds": 0.9829664579592645,
+      "projected_scoring_hours": 2.7128212396069538,
+      "source_row_index": 458
+    },
+    {
+      "canonical_hash": "8e2379439d3d0ab0b1de49aced7792ce",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 326,
+        "3": 1758,
+        "4": 3812
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 8019,
+      "nonterminal_state_count": 5950,
+      "oracle_seconds": 0.574123915983364,
+      "projected_scoring_hours": 1.4054232804232802,
+      "source_row_index": 342
+    },
+    {
+      "canonical_hash": "8ec739eadb6694ada5db61439dcd2498",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 28,
+        "2": 318,
+        "3": 1924,
+        "4": 5495
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 12156,
+      "nonterminal_state_count": 7780,
+      "oracle_seconds": 0.6759017499862239,
+      "projected_scoring_hours": 1.837679516250945,
+      "source_row_index": 345
+    },
+    {
+      "canonical_hash": "8fbc94dfecc0a6c4372bde4faf15c751",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 245,
+        "3": 1529,
+        "4": 4904
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 12060,
+      "nonterminal_state_count": 6710,
+      "oracle_seconds": 0.5529989580390975,
+      "projected_scoring_hours": 1.5849395313681027,
+      "source_row_index": 407
+    },
+    {
+      "canonical_hash": "903d8b12d2301215b3398e0ceec11e2b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 342,
+        "3": 1676,
+        "4": 2869
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 6121,
+      "nonterminal_state_count": 4955,
+      "oracle_seconds": 0.5283160000108182,
+      "projected_scoring_hours": 1.1703987150415722,
+      "source_row_index": 494
+    },
+    {
+      "canonical_hash": "94596204f3a69e1f1923d1750fa1fb9d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 585,
+        "3": 3900,
+        "4": 11802
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 26575,
+      "nonterminal_state_count": 16346,
+      "oracle_seconds": 1.4505631659994833,
+      "projected_scoring_hours": 3.861016628873772,
+      "source_row_index": 361
+    },
+    {
+      "canonical_hash": "95b5262b5bca95a3fcb3735b97777ea8",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 402,
+        "3": 2410,
+        "4": 5545
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 11336,
+      "nonterminal_state_count": 8410,
+      "oracle_seconds": 0.7846769590396434,
+      "projected_scoring_hours": 1.9864890400604684,
+      "source_row_index": 335
+    },
+    {
+      "canonical_hash": "97508549007430f179c7a175b712b342",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 549,
+        "3": 3214,
+        "4": 6897
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 14113,
+      "nonterminal_state_count": 10734,
+      "oracle_seconds": 1.1043744169874117,
+      "projected_scoring_hours": 2.5354308390022675,
+      "source_row_index": 431
+    },
+    {
+      "canonical_hash": "9b103eda201f87c4f49d88a9fb170c52",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 532,
+        "3": 3149,
+        "4": 8004
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 16689,
+      "nonterminal_state_count": 11738,
+      "oracle_seconds": 1.115352124965284,
+      "projected_scoring_hours": 2.7725812547241118,
+      "source_row_index": 383
+    },
+    {
+      "canonical_hash": "a13d23165fb13a6f3ed61da71feed40b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 397,
+        "3": 2462,
+        "4": 6625
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 14384,
+      "nonterminal_state_count": 9523,
+      "oracle_seconds": 0.837923499988392,
+      "projected_scoring_hours": 2.249385865457294,
+      "source_row_index": 344
+    },
+    {
+      "canonical_hash": "a2352da73d79e330602a956d8d3e81e2",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 718,
+        "3": 5219,
+        "4": 16603
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 38365,
+      "nonterminal_state_count": 22595,
+      "oracle_seconds": 2.0911966250278056,
+      "projected_scoring_hours": 5.337065381708239,
+      "source_row_index": 382
+    },
+    {
+      "canonical_hash": "a30af16e8fb2d2da8eae0bae4f52315f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 733,
+        "3": 5472,
+        "4": 18716
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 44236,
+      "nonterminal_state_count": 24987,
+      "oracle_seconds": 2.1764852920314297,
+      "projected_scoring_hours": 5.9020691609977325,
+      "source_row_index": 470
+    },
+    {
+      "canonical_hash": "a74fd7d4fdac28bc8514a9579a893a17",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 189,
+        "3": 1100,
+        "4": 3169
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 7135,
+      "nonterminal_state_count": 4482,
+      "oracle_seconds": 0.37623687501763925,
+      "projected_scoring_hours": 1.058673469387755,
+      "source_row_index": 420
+    },
+    {
+      "canonical_hash": "a753d5c11f8cfaf32398a41807c4a3bf",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 409,
+        "3": 2733,
+        "4": 8345
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 18281,
+      "nonterminal_state_count": 11545,
+      "oracle_seconds": 0.9964129580184817,
+      "projected_scoring_hours": 2.7269935752078607,
+      "source_row_index": 410
+    },
+    {
+      "canonical_hash": "a9891792f1720a2dac787ff3b4fcd094",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 407,
+        "3": 2751,
+        "4": 9050
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 20971,
+      "nonterminal_state_count": 12244,
+      "oracle_seconds": 1.0213906250428408,
+      "projected_scoring_hours": 2.8921012849584278,
+      "source_row_index": 436
+    },
+    {
+      "canonical_hash": "aaf1709fc72ad598956b06dd52b7604c",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 677,
+        "3": 4591,
+        "4": 13089
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 26575,
+      "nonterminal_state_count": 18427,
+      "oracle_seconds": 1.7489828750258312,
+      "projected_scoring_hours": 4.352560468631897,
+      "source_row_index": 400
+    },
+    {
+      "canonical_hash": "ac7d8a44684bcd2c541a8350922649b8",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 426,
+        "3": 2939,
+        "4": 9455
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 22338,
+      "nonterminal_state_count": 12857,
+      "oracle_seconds": 1.088945917028468,
+      "projected_scoring_hours": 3.036895313681028,
+      "source_row_index": 360
+    },
+    {
+      "canonical_hash": "ae4899bb6ace2a9cafdefcc87281cbc0",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 411,
+        "3": 2825,
+        "4": 9312
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 22274,
+      "nonterminal_state_count": 12583,
+      "oracle_seconds": 1.0718601669650525,
+      "projected_scoring_hours": 2.9721749811035525,
+      "source_row_index": 479
+    },
+    {
+      "canonical_hash": "afb498162332a40b718cd0e07a18f93e",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 569,
+        "3": 3556,
+        "4": 9436
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 20132,
+      "nonterminal_state_count": 13621,
+      "oracle_seconds": 1.3176482089911588,
+      "projected_scoring_hours": 3.2173563869992443,
+      "source_row_index": 402
+    },
+    {
+      "canonical_hash": "b0c3d2f4be1c50464c16dd1253bced62",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 435,
+        "3": 3056,
+        "4": 10553
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 26220,
+      "nonterminal_state_count": 14107,
+      "oracle_seconds": 1.2003368330188096,
+      "projected_scoring_hours": 3.3321523053665913,
+      "source_row_index": 409
+    },
+    {
+      "canonical_hash": "b11b49a3b04f7616ff63778134958d06",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 526,
+        "3": 2896,
+        "4": 6674
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 13915,
+      "nonterminal_state_count": 10143,
+      "oracle_seconds": 1.029588709003292,
+      "projected_scoring_hours": 2.3958333333333335,
+      "source_row_index": 499
+    },
+    {
+      "canonical_hash": "b4d109cb489f654b66fe5823018e11e6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 31,
+        "2": 384,
+        "3": 2572,
+        "4": 8455
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 20760,
+      "nonterminal_state_count": 11444,
+      "oracle_seconds": 0.9565027499920689,
+      "projected_scoring_hours": 2.7031368102796676,
+      "source_row_index": 369
+    },
+    {
+      "canonical_hash": "b8e443aee7cd0a49ee1fb1029ed3462f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 193,
+        "3": 1199,
+        "4": 4119
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 10947,
+      "nonterminal_state_count": 5533,
+      "oracle_seconds": 0.4272789999959059,
+      "projected_scoring_hours": 1.3069255479969768,
+      "source_row_index": 346
+    },
+    {
+      "canonical_hash": "bee488a082480a08b785bdca9333e709",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 237,
+        "3": 1470,
+        "4": 4727
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 11141,
+      "nonterminal_state_count": 6461,
+      "oracle_seconds": 0.5278309169807471,
+      "projected_scoring_hours": 1.5261243386243386,
+      "source_row_index": 459
+    },
+    {
+      "canonical_hash": "bf04241cd5a51fbe551836c4ea42e5e1",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 28,
+        "2": 261,
+        "3": 1148,
+        "4": 2129
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 4612,
+      "nonterminal_state_count": 3586,
+      "oracle_seconds": 0.36977716704132035,
+      "projected_scoring_hours": 0.8470332577475435,
+      "source_row_index": 481
+    },
+    {
+      "canonical_hash": "bf8ef685777626bedbdf6ba9b9311716",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 615,
+        "3": 4287,
+        "4": 13787
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 32065,
+      "nonterminal_state_count": 18752,
+      "oracle_seconds": 1.6614952920353971,
+      "projected_scoring_hours": 4.429327286470143,
+      "source_row_index": 475
+    },
+    {
+      "canonical_hash": "c0c8a88e753a40330a36f72bbe16585f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 31,
+        "2": 401,
+        "3": 2514,
+        "4": 5987
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 12067,
+      "nonterminal_state_count": 8957,
+      "oracle_seconds": 0.8363993749953806,
+      "projected_scoring_hours": 2.115693499622071,
+      "source_row_index": 486
+    },
+    {
+      "canonical_hash": "c517400d4214ac6e70d3632aa597e701",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 687,
+        "3": 4801,
+        "4": 14637
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 32842,
+      "nonterminal_state_count": 20192,
+      "oracle_seconds": 1.809912750031799,
+      "projected_scoring_hours": 4.769463340891912,
+      "source_row_index": 469
+    },
+    {
+      "canonical_hash": "c58c37c37592c159cd74b234aaadcb44",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 256,
+        "3": 1667,
+        "4": 5491
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 13326,
+      "nonterminal_state_count": 7460,
+      "oracle_seconds": 0.6061284170136787,
+      "projected_scoring_hours": 1.7620937263794407,
+      "source_row_index": 379
+    },
+    {
+      "canonical_hash": "c6b821f676e17d4e475fc8f54309a42d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 172,
+        "3": 895,
+        "4": 2235
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 4787,
+      "nonterminal_state_count": 3334,
+      "oracle_seconds": 0.30233429197687656,
+      "projected_scoring_hours": 0.787509448223734,
+      "source_row_index": 388
+    },
+    {
+      "canonical_hash": "c77d1042cf2bec2ba18f2506a5d9efc7",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 426,
+        "3": 2929,
+        "4": 9164
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 19955,
+      "nonterminal_state_count": 12554,
+      "oracle_seconds": 1.071949708973989,
+      "projected_scoring_hours": 2.9653250188964475,
+      "source_row_index": 349
+    },
+    {
+      "canonical_hash": "c7841f1c956fc3ac8f849b955b222623",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 421,
+        "3": 2762,
+        "4": 7745
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 15766,
+      "nonterminal_state_count": 10983,
+      "oracle_seconds": 0.9862066670320928,
+      "projected_scoring_hours": 2.5942460317460316,
+      "source_row_index": 413
+    },
+    {
+      "canonical_hash": "c7d6c7673d980a65b45c30593db98973",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 306,
+        "3": 1641,
+        "4": 3667
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 7571,
+      "nonterminal_state_count": 5666,
+      "oracle_seconds": 0.5398444999591447,
+      "projected_scoring_hours": 1.3383408919123205,
+      "source_row_index": 380
+    },
+    {
+      "canonical_hash": "c7d8429226351f36c12e566979fbe569",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 221,
+        "3": 1062,
+        "4": 1919
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 4135,
+      "nonterminal_state_count": 3243,
+      "oracle_seconds": 0.32530604099156335,
+      "projected_scoring_hours": 0.7660147392290249,
+      "source_row_index": 447
+    },
+    {
+      "canonical_hash": "c92b9ba5e551f2fed522d75907ade1a8",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 425,
+        "3": 2781,
+        "4": 8016
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 17036,
+      "nonterminal_state_count": 11272,
+      "oracle_seconds": 1.0013251670170575,
+      "projected_scoring_hours": 2.6625094482237337,
+      "source_row_index": 495
+    },
+    {
+      "canonical_hash": "ca24a12594668befb9a5830f0400bbae",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 427,
+        "3": 2858,
+        "4": 8545
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 18185,
+      "nonterminal_state_count": 11867,
+      "oracle_seconds": 1.0290088749607094,
+      "projected_scoring_hours": 2.803051776266062,
+      "source_row_index": 457
+    },
+    {
+      "canonical_hash": "cecd93d40e35cd14037c455352fe60e1",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 318,
+        "3": 1682,
+        "4": 3274
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 6904,
+      "nonterminal_state_count": 5322,
+      "oracle_seconds": 0.5429831249639392,
+      "projected_scoring_hours": 1.2570861678004535,
+      "source_row_index": 365
+    },
+    {
+      "canonical_hash": "cf05d3be6d5b3c8e9152edc4aabf7232",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 740,
+        "3": 5567,
+        "4": 18572
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 42125,
+      "nonterminal_state_count": 24929,
+      "oracle_seconds": 2.1960399160161614,
+      "projected_scoring_hours": 5.8883692365835225,
+      "source_row_index": 435
+    },
+    {
+      "canonical_hash": "cf22c79c1d28ad3dcd8ae2919b1b3f12",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 422,
+        "3": 2932,
+        "4": 9826
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 23488,
+      "nonterminal_state_count": 13214,
+      "oracle_seconds": 1.1095416669850238,
+      "projected_scoring_hours": 3.1212207105064245,
+      "source_row_index": 384
+    },
+    {
+      "canonical_hash": "cf244047ad3ca385a969ee562bfc8ea6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 434,
+        "3": 3028,
+        "4": 9590
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 20922,
+      "nonterminal_state_count": 13087,
+      "oracle_seconds": 1.1116169590386562,
+      "projected_scoring_hours": 3.0912226001511716,
+      "source_row_index": 454
+    },
+    {
+      "canonical_hash": "cfc9670a72f5a762d57af5992b1137ff",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 614,
+        "3": 4286,
+        "4": 13431
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 30356,
+      "nonterminal_state_count": 18390,
+      "oracle_seconds": 1.6507261670194566,
+      "projected_scoring_hours": 4.3438208616780045,
+      "source_row_index": 374
+    },
+    {
+      "canonical_hash": "d0a6fe8643da0bb32b96ea71c332bf51",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 385,
+        "3": 2182,
+        "4": 4830
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 9972,
+      "nonterminal_state_count": 7453,
+      "oracle_seconds": 0.7218408340122551,
+      "projected_scoring_hours": 1.7604402872260017,
+      "source_row_index": 372
+    },
+    {
+      "canonical_hash": "d1083912627b24b9b46d762928c4170b",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 18,
+        "2": 158,
+        "3": 899,
+        "4": 2771
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 7097,
+      "nonterminal_state_count": 3847,
+      "oracle_seconds": 0.31924262503162026,
+      "projected_scoring_hours": 0.908682917611489,
+      "source_row_index": 429
+    },
+    {
+      "canonical_hash": "d3f09a13719c634ee13896905e9d5731",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 679,
+        "3": 4694,
+        "4": 14057
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 29255,
+      "nonterminal_state_count": 19492,
+      "oracle_seconds": 1.7194296249654144,
+      "projected_scoring_hours": 4.604119425547997,
+      "source_row_index": 338
+    },
+    {
+      "canonical_hash": "d6fa29e88f8acbecb70c65cb7266c806",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 357,
+        "3": 2339,
+        "4": 7675
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 19834,
+      "nonterminal_state_count": 10404,
+      "oracle_seconds": 0.9006816250039265,
+      "projected_scoring_hours": 2.457482993197279,
+      "source_row_index": 351
+    },
+    {
+      "canonical_hash": "d7620d0a2283793ef8ea9bc87ef449a6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 558,
+        "3": 3560,
+        "4": 10125
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 21747,
+      "nonterminal_state_count": 14298,
+      "oracle_seconds": 1.339825750037562,
+      "projected_scoring_hours": 3.377267573696145,
+      "source_row_index": 376
+    },
+    {
+      "canonical_hash": "d7f0fd9158f461075a7e3858b615ebe0",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 675,
+        "3": 4428,
+        "4": 11908
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 24420,
+      "nonterminal_state_count": 17063,
+      "oracle_seconds": 1.6333292499766685,
+      "projected_scoring_hours": 4.030376039304611,
+      "source_row_index": 463
+    },
+    {
+      "canonical_hash": "daf5f7de9ee4f60f926167dd90fbfceb",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 432,
+        "3": 3037,
+        "4": 10306
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 24931,
+      "nonterminal_state_count": 13813,
+      "oracle_seconds": 1.1756597500061616,
+      "projected_scoring_hours": 3.2627078609221467,
+      "source_row_index": 443
+    },
+    {
+      "canonical_hash": "dc72cf37404283f7d1e635755ed2d1ce",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 13,
+        "2": 97,
+        "3": 426,
+        "4": 983
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 2306,
+      "nonterminal_state_count": 1534,
+      "oracle_seconds": 0.12840895797125995,
+      "projected_scoring_hours": 0.36233938019652306,
+      "source_row_index": 337
+    },
+    {
+      "canonical_hash": "dedde0a849704e9e876a81db7348461f",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 557,
+        "3": 3429,
+        "4": 9277
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 19489,
+      "nonterminal_state_count": 13318,
+      "oracle_seconds": 1.234901042014826,
+      "projected_scoring_hours": 3.1457860922146637,
+      "source_row_index": 366
+    },
+    {
+      "canonical_hash": "df4e71f32f451b076651082aa90ee0a9",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 250,
+        "3": 1566,
+        "4": 4510
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 9642,
+      "nonterminal_state_count": 6354,
+      "oracle_seconds": 0.5386605829698965,
+      "projected_scoring_hours": 1.5008503401360545,
+      "source_row_index": 396
+    },
+    {
+      "canonical_hash": "dff669b1514fcc4b246cf90c9f5248be",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 584,
+        "3": 3783,
+        "4": 10542
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 22470,
+      "nonterminal_state_count": 14956,
+      "oracle_seconds": 1.3654068339965306,
+      "projected_scoring_hours": 3.5326908541194255,
+      "source_row_index": 362
+    },
+    {
+      "canonical_hash": "e03765f465a8476877208715738019ae",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 428,
+        "3": 2867,
+        "4": 8686
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 18923,
+      "nonterminal_state_count": 12014,
+      "oracle_seconds": 1.021393499977421,
+      "projected_scoring_hours": 2.8377739984882844,
+      "source_row_index": 347
+    },
+    {
+      "canonical_hash": "e2a88d9a83069cdb49c2bd71d824e328",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 20,
+        "2": 191,
+        "3": 1152,
+        "4": 3550
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 8150,
+      "nonterminal_state_count": 4916,
+      "oracle_seconds": 0.3959579999791458,
+      "projected_scoring_hours": 1.1611866969009825,
+      "source_row_index": 381
+    },
+    {
+      "canonical_hash": "e507c8cef04c394d79703354d8205982",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 402,
+        "3": 2572,
+        "4": 7013
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 14695,
+      "nonterminal_state_count": 10034,
+      "oracle_seconds": 0.9129960829741322,
+      "projected_scoring_hours": 2.370086923658352,
+      "source_row_index": 445
+    },
+    {
+      "canonical_hash": "e8097fbaee8f135bc8497f1995e77ba7",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 428,
+        "3": 2887,
+        "4": 8591
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 18226,
+      "nonterminal_state_count": 11947,
+      "oracle_seconds": 1.050058416032698,
+      "projected_scoring_hours": 2.821948223733938,
+      "source_row_index": 440
+    },
+    {
+      "canonical_hash": "e90ba9e6574efd7ed537d2a302aedcb9",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 737,
+        "3": 5552,
+        "4": 18586
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 43890,
+      "nonterminal_state_count": 24928,
+      "oracle_seconds": 2.22863095899811,
+      "projected_scoring_hours": 5.888133030990174,
+      "source_row_index": 397
+    },
+    {
+      "canonical_hash": "ea7a0a065b00d120802c4d24855f912d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 404,
+        "3": 2560,
+        "4": 7587
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 17965,
+      "nonterminal_state_count": 10595,
+      "oracle_seconds": 0.9454300420475192,
+      "projected_scoring_hours": 2.5025982615268334,
+      "source_row_index": 408
+    },
+    {
+      "canonical_hash": "ea80282d102174a14c1f679c2e868901",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 400,
+        "3": 2580,
+        "4": 7800
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 16978,
+      "nonterminal_state_count": 10816,
+      "oracle_seconds": 0.9425542500102893,
+      "projected_scoring_hours": 2.554799697656841,
+      "source_row_index": 391
+    },
+    {
+      "canonical_hash": "ec1438d6bc84bb8f700ae263a7ac8852",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 414,
+        "3": 2497,
+        "4": 5761
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 11572,
+      "nonterminal_state_count": 8733,
+      "oracle_seconds": 0.8271209169761278,
+      "projected_scoring_hours": 2.062783446712018,
+      "source_row_index": 392
+    },
+    {
+      "canonical_hash": "eec8553950ca0b2e87259961cb17c8f7",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 355,
+        "3": 1806,
+        "4": 3272
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 6971,
+      "nonterminal_state_count": 5482,
+      "oracle_seconds": 0.5700998340034857,
+      "projected_scoring_hours": 1.2948790627362057,
+      "source_row_index": 339
+    },
+    {
+      "canonical_hash": "f1c1a3f2e5d9aff88f97d30f5f571763",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 252,
+        "3": 1599,
+        "4": 4828
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 10629,
+      "nonterminal_state_count": 6704,
+      "oracle_seconds": 0.5672073329915293,
+      "projected_scoring_hours": 1.5835222978080121,
+      "source_row_index": 427
+    },
+    {
+      "canonical_hash": "f2ae6f86f68eee644ce997186c88ea8a",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 256,
+        "3": 1651,
+        "4": 5120
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 11167,
+      "nonterminal_state_count": 7059,
+      "oracle_seconds": 0.5802334590116516,
+      "projected_scoring_hours": 1.6673752834467122,
+      "source_row_index": 421
+    },
+    {
+      "canonical_hash": "f5ab2987c97225ee5458fce6e0fbc7d6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 697,
+        "3": 4958,
+        "4": 15386
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 33437,
+      "nonterminal_state_count": 21090,
+      "oracle_seconds": 1.9014657919760793,
+      "projected_scoring_hours": 4.981575963718821,
+      "source_row_index": 450
+    },
+    {
+      "canonical_hash": "f5cba603a5e6c68b628a05e771a38e52",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 29,
+        "2": 356,
+        "3": 2317,
+        "4": 7307
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 17053,
+      "nonterminal_state_count": 10029,
+      "oracle_seconds": 0.8619841660256498,
+      "projected_scoring_hours": 2.36890589569161,
+      "source_row_index": 478
+    },
+    {
+      "canonical_hash": "f6fab68d2fe2c78b9924bcff3732735d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 40,
+        "2": 530,
+        "3": 3201,
+        "4": 8621
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 18117,
+      "nonterminal_state_count": 12403,
+      "oracle_seconds": 1.1569997079786845,
+      "projected_scoring_hours": 2.9296579743008317,
+      "source_row_index": 340
+    },
+    {
+      "canonical_hash": "f805a3b72cab1ad43d64659f7748cd3c",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 729,
+        "3": 5246,
+        "4": 16089
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 34340,
+      "nonterminal_state_count": 22148,
+      "oracle_seconds": 1.9971148750046268,
+      "projected_scoring_hours": 5.231481481481481,
+      "source_row_index": 455
+    },
+    {
+      "canonical_hash": "f9a0e81e70c7f76eb18fbadb98e3882d",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 429,
+        "3": 2950,
+        "4": 9449
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 21184,
+      "nonterminal_state_count": 12869,
+      "oracle_seconds": 1.1115716670174152,
+      "projected_scoring_hours": 3.03972978080121,
+      "source_row_index": 370
+    },
+    {
+      "canonical_hash": "faa62a0e65c6cbe64df7de938a3c3814",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 45,
+        "2": 704,
+        "3": 4976,
+        "4": 14901
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 33042,
+      "nonterminal_state_count": 20644,
+      "oracle_seconds": 1.8728478330303915,
+      "projected_scoring_hours": 4.876228269085412,
+      "source_row_index": 490
+    },
+    {
+      "canonical_hash": "fb45986789ddb46d70e042e244c59ec5",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 41,
+        "2": 585,
+        "3": 3833,
+        "4": 11215
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 25724,
+      "nonterminal_state_count": 15680,
+      "oracle_seconds": 1.4314549579867162,
+      "projected_scoring_hours": 3.7037037037037037,
+      "source_row_index": 357
+    },
+    {
+      "canonical_hash": "fb7c95f904ced501118e405e9cdda4c6",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 19,
+        "2": 144,
+        "3": 711,
+        "4": 1781
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 3787,
+      "nonterminal_state_count": 2657,
+      "oracle_seconds": 0.22694479202618822,
+      "projected_scoring_hours": 0.627598261526833,
+      "source_row_index": 477
+    },
+    {
+      "canonical_hash": "fbc206edbe370bb5479df5a817a0eec7",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 32,
+        "2": 385,
+        "3": 2442,
+        "4": 7134
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 14991,
+      "nonterminal_state_count": 10001,
+      "oracle_seconds": 0.8633898330153897,
+      "projected_scoring_hours": 2.3622921390778533,
+      "source_row_index": 446
+    },
+    {
+      "canonical_hash": "ff0f9001b9536ec28ea755723b7a37ea",
+      "eligible_state_count_by_depth": {
+        "0": 1,
+        "1": 22,
+        "2": 237,
+        "3": 1473,
+        "4": 4577
+      },
+      "exceeds_node_limit": false,
+      "has_eligible_state_at_every_informative_depth": true,
+      "n_values": 6,
+      "node_count": 10543,
+      "nonterminal_state_count": 6320,
+      "oracle_seconds": 0.5201284170034342,
+      "projected_scoring_hours": 1.4928193499622073,
+      "source_row_index": 363
+    }
+  ],
+  "six_number_canary": {
+    "canonical_hash": "dc72cf37404283f7d1e635755ed2d1ce",
+    "is_runnable": true,
+    "nonterminal_state_count": 1534,
+    "projected_cost_usd": 0.08696145124716553,
+    "projected_hours": 0.36233938019652306,
+    "reason": "within the predeclared time and cost ceilings"
+  },
+  "strata": {
+    "5": {
+      "fully_eligible_problem_count": 167,
+      "informative_depths": [
+        0,
+        1,
+        2
+      ],
+      "is_stopped_by_node_limit": false,
+      "limit_exceeded_count": 0,
+      "limit_exceeded_fraction": 0.0,
+      "node_count": {
+        "maximum": 3366.0,
+        "p50": 1828.0,
+        "p90": 2976.0
+      },
+      "nonterminal_state_count": {
+        "maximum": 1614.0,
+        "p50": 885.0,
+        "p90": 1525.0
+      },
+      "oracle_seconds": {
+        "maximum": 0.12115004198858514,
+        "p50": 0.06795570801477879,
+        "p90": 0.10601774998940527
+      },
+      "problem_count": 167,
+      "projected_scoring_hours": {
+        "p50": 0.20904195011337867,
+        "total": 40.04889455782313
+      }
+    },
+    "6": {
+      "fully_eligible_problem_count": 166,
+      "informative_depths": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "is_stopped_by_node_limit": false,
+      "limit_exceeded_count": 0,
+      "limit_exceeded_fraction": 0.0,
+      "node_count": {
+        "maximum": 44236.0,
+        "p50": 17965.0,
+        "p90": 33042.0
+      },
+      "nonterminal_state_count": {
+        "maximum": 24987.0,
+        "p50": 11272.0,
+        "p90": 20644.0
+      },
+      "oracle_seconds": {
+        "maximum": 2.22863095899811,
+        "p50": 0.9964129580184817,
+        "p90": 1.8728478330303915
+      },
+      "problem_count": 166,
+      "projected_scoring_hours": {
+        "p50": 2.6625094482237337,
+        "total": 450.84065570672715
+      }
+    }
+  }
+}
