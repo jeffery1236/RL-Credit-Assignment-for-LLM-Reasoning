@@ -278,3 +278,47 @@ def test_deadline_refuses_a_problem_that_cannot_finish_at_all(
 
     with pytest.raises(ValueError, match="cannot finish"):
         run_confirmatory_benchmark(args)
+
+
+def test_a_predeclared_slice_with_other_settings_is_only_exploratory():
+    parser = build_arg_parser()
+    slice_arguments = [
+        "--validation-dataset", "d", "--output", "o",
+        "--number-count", "4", "--problem-offset", "50", "--problem-count", "50",
+    ]
+
+    assert decision_scope(parser.parse_args(slice_arguments)) == "confirmatory"
+    for changed_setting in (
+        ["--seed", "1"],
+        ["--bootstrap-seed", "1"],
+        ["--bootstrap-replicates", "20"],
+        ["--temperature", "0.7"],
+    ):
+        assert decision_scope(parser.parse_args([*slice_arguments, *changed_setting])) == (
+            "exploratory"
+        )
+
+
+def test_a_resume_past_the_deadline_stops_cleanly_instead_of_raising(
+    dataset_path, tmp_path, fake_scorer, monkeypatch
+):
+    output_directory = tmp_path / "resume"
+    main(_arguments(dataset_path, output_directory, "--problem-count", "1"))
+    # Reusing the cached first problem already reads past the deadline, but the
+    # second problem alone could finish from a clean start.
+    monkeypatch.setattr(confirmatory.time, "monotonic", _SteppingClock())
+    args = build_arg_parser().parse_args(
+        _arguments(
+            dataset_path,
+            output_directory,
+            "--problem-count",
+            "2",
+            "--scoring-deadline-seconds",
+            "500",
+        )
+    )
+
+    progress = run_confirmatory_benchmark(args)
+
+    assert progress["status"] == "incomplete"
+    assert progress["remaining_canonical_hashes"] == ["b-hash"]

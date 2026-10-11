@@ -123,3 +123,12 @@ def test_six_number_canary_refuses_above_the_time_ceiling():
     assert too_slow.projected_scoring_hours > 6.0
     assert decision["is_runnable"] is False
     assert six_number_canary_decision(None)["is_runnable"] is False
+
+
+def test_six_number_canary_is_never_runnable_when_its_stratum_is_stopped():
+    decision = six_number_canary_decision(
+        _profile("small", nonterminal_state_count=10), is_stratum_stopped=True
+    )
+
+    assert decision["is_runnable"] is False
+    assert "node-limit" in decision["reason"]

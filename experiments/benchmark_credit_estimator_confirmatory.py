@@ -88,6 +88,14 @@ RUN_MANIFEST_NAME = "run_manifest.json"
 RUN_PROGRESS_NAME = "run_progress.json"
 # (number count, hash-order offset, problem count) of the predeclared slices.
 PREDECLARED_CONFIRMATORY_SLICES = frozenset({(4, 50, 50), (5, 0, 50)})
+PREDECLARED_RUN_SETTINGS = {
+    "seed": 20_261_010,
+    "bootstrap_seed": 20_261_011,
+    "bootstrap_replicates": 1_000,
+    "estimator_pool_size": 16,
+    "temperature": 1.0,
+    "model": "Qwen/Qwen3.5-4B",
+}
 
 
 def select_problems_by_canonical_hash(
@@ -121,14 +129,21 @@ def select_problems_by_canonical_hash(
 
 
 def decision_scope(args: argparse.Namespace) -> str:
-    """Name how much weight the run's gate decision may carry."""
+    """Name how much weight the run's gate decision may carry.
+
+    A predeclared slice run with any non-predeclared setting is exploratory.
+    """
     if args.canonical_hash:
         return "feasibility-canary"
-    if (
+    is_predeclared_slice = (
         args.number_count,
         args.problem_offset,
         args.problem_count,
-    ) in PREDECLARED_CONFIRMATORY_SLICES:
+    ) in PREDECLARED_CONFIRMATORY_SLICES
+    has_predeclared_settings = all(
+        getattr(args, name) == value for name, value in PREDECLARED_RUN_SETTINGS.items()
+    )
+    if is_predeclared_slice and has_predeclared_settings:
         return "confirmatory"
     return "exploratory"
 
@@ -543,7 +558,10 @@ def run_confirmatory_benchmark(
                     + state_scorings / state_scorings_per_second
                 )
                 if projected_finish > args.scoring_deadline_seconds:
-                    if scored_this_run_states == 0:
+                    if (
+                        state_scorings / state_scorings_per_second
+                        > args.scoring_deadline_seconds
+                    ):
                         raise ValueError(
                             f"Problem {selected_problem.canonical_hash} cannot "
                             "finish scoring before the deadline"

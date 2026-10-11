@@ -216,8 +216,14 @@ def select_six_number_canary(
     )
 
 
-def six_number_canary_decision(canary: ProblemFeasibility | None) -> dict[str, object]:
-    """Apply the predeclared time and cost ceilings to the six-number canary."""
+def six_number_canary_decision(
+    canary: ProblemFeasibility | None,
+    *,
+    is_stratum_stopped: bool = False,
+) -> dict[str, object]:
+    """Apply the node-limit stop and the time and cost ceilings to the canary."""
+    if is_stratum_stopped:
+        return {"is_runnable": False, "reason": "the six-number stratum hit its node-limit stop"}
     if canary is None:
         return {"is_runnable": False, "reason": "no fully eligible six-number problem"}
     projected_cost = canary.projected_scoring_hours * HOURLY_RATE_USD
@@ -288,7 +294,8 @@ def profile_horizon_feasibility(
         )
     if profiles_by_count.get(6):
         report["six_number_canary"] = six_number_canary_decision(
-            select_six_number_canary(profiles_by_count[6])
+            select_six_number_canary(profiles_by_count[6]),
+            is_stratum_stopped=bool(report["strata"]["6"]["is_stopped_by_node_limit"]),
         )
     return report
 
