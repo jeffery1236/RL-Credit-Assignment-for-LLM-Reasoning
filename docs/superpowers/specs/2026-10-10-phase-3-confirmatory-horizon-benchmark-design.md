@@ -172,3 +172,11 @@ Recommend moving to Phase 4 (the RL baseline) only if Benchmark C is
 affordable exact-policy cost. A `CONFIRMED` primary with a failed baseline-value
 gate means extra child rollouts help but the baseline adds nothing measurable;
 that is reported as such, not as support for counterfactual baselines.
+
+## Amendment (2026-10-11): five-number budget
+
+The first 50-problem five-number launch (Pod `99g55i8ft78gzo`) lost its network
+volume to input/output errors after about 4 hours 15 minutes and produced no
+downloadable output. The user approved raising the cumulative five-number
+ceiling from `$10` to `$15` for one relaunch. No other part of the design
+changes, and the decision to relaunch did not depend on estimator outcomes.
